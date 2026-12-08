@@ -24,5 +24,5 @@ Denormalization, Normalization, Materialized view, N+1 problem, GraphQL, Backend
 
 ## Tentativas
 
-| # | Data | Resultado | Pasta |
-|---|------|-----------|-------|
+| # | Data | Nota | Resultado | Pasta |
+|---|------|------|-----------|-------|

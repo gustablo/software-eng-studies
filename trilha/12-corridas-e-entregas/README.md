@@ -24,5 +24,5 @@ Microservices, Monolith, gRPC, Service discovery, Service mesh, Sidecar, Ambassa
 
 ## Tentativas
 
-| # | Data | Resultado | Pasta |
-|---|------|-----------|-------|
+| # | Data | Nota | Resultado | Pasta |
+|---|------|------|-----------|-------|

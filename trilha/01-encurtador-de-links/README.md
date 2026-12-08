@@ -24,5 +24,5 @@ How does the internet work, DNS, HTTP, REST, Relational databases, Database inde
 
 ## Tentativas
 
-| # | Data | Resultado | Pasta |
-|---|------|-----------|-------|
+| # | Data | Nota | Resultado | Pasta |
+|---|------|------|-----------|-------|

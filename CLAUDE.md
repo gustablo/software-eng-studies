@@ -7,6 +7,7 @@ Este repositório é o caderno de estudos do usuário: system design + produto, 
 ```
 progresso/estado.md        estado atual: etapa, mapa de habilidades, lacunas, onde parou
 progresso/historico.md     uma linha por sessão (log)
+progresso/notas.md         a nota de cada tentativa, por critério
 trilha/README.md           índice da trilha com o status de cada etapa
 trilha/NN-nome/README.md   a etapa: conceitos, foco de produto, tabela de tentativas
 trilha/NN-nome/tentativas/tentativa-XX/
@@ -26,7 +27,7 @@ templates/                 modelos de solucao.md, revisao.md e conceito.md
 3. **Salve enquanto avança.** Atualize `solucao.md` ao fim de cada fase (produto, requisitos, desenho, reviravolta), para que nada se perca se a sessão cair.
 4. **Diagramas:** o usuário desenha no Excalidraw e salva em `imagens/` da tentativa como `desenho-v1.png`, `desenho-v2.png`... (de preferência exportado com "Embed scene", para o PNG reabrir editável no Excalidraw; arquivos `.excalidraw` também valem). Cada versão é uma linha em "Iterações do desenho" do `solucao.md`, com o feedback dado. Nunca sobrescreva uma versão anterior. Se o usuário colar um print direto no chat, dê o feedback e peça que ele salve a imagem como a próxima versão em `imagens/`, já que você não consegue gravar a imagem colada. Se ele só descrever a arquitetura em texto, registre um diagrama em Mermaid.
 5. **Conceitos:** quando uma aula socrática terminar, crie ou atualize `conceitos/<conceito>.md` a partir de `templates/conceito.md`: a explicação nas palavras do usuário, o complemento do mentor, as etapas onde apareceu e um link para o tópico no roadmap.sh. Atualize `conceitos/README.md`.
-6. **Ao fechar uma tentativa:** preencha o resultado em `revisao.md`, adicione a linha na tabela de tentativas do README da etapa, atualize o status da etapa nos dois READMEs (`não iniciada`, `em andamento`, `concluída`) e atualize `progresso/estado.md`.
+6. **Ao fechar uma tentativa:** preencha o `revisao.md` inteiro (nota por critério, o que faltou, como chegar ao 10, solução de referência e resultado), adicione a linha em `progresso/notas.md` e na tabela de tentativas do README da etapa (com a nota), atualize o status da etapa nos dois READMEs (`não iniciada`, `em andamento`, `concluída`) e atualize `progresso/estado.md`.
 7. **Ao fim de toda sessão** (ou no `/salvar`): atualize `progresso/estado.md`, adicione uma linha em `progresso/historico.md` e faça commit e push.
 
 ## Git

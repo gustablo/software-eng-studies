@@ -20,5 +20,5 @@ Authentication, JWT, OAuth, OpenID, Cookie-based auth, bcrypt, Valet key, Federa
 
 ## Tentativas
 
-| # | Data | Resultado | Pasta |
-|---|------|-----------|-------|
+| # | Data | Nota | Resultado | Pasta |
+|---|------|------|-----------|-------|

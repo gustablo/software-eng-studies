@@ -24,5 +24,5 @@ Long/short polling, Server-sent events, WebSockets, SQL vs NoSQL, Key-value/Docu
 
 ## Tentativas
 
-| # | Data | Resultado | Pasta |
-|---|------|-----------|-------|
+| # | Data | Nota | Resultado | Pasta |
+|---|------|------|-----------|-------|

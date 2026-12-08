@@ -1,26 +1,59 @@
 # Revisão do mentor — etapa NN, tentativa XX
 
 **Data:** AAAA-MM-DD
+**Nota:** X,X / 10
 **Resultado:** aprovado | reforço
+
+## Nota por critério
+
+| Critério | Pontos | Nota | Por quê |
+|----------|--------|------|---------|
+| Produto | 2,0 | | |
+| Requisitos e estimativas | 1,0 | | |
+| Arquitetura | 2,0 | | |
+| Dados | 1,5 | | |
+| Escala e confiabilidade | 1,5 | | |
+| Trade-offs | 1,0 | | |
+| Reviravolta | 1,0 | | |
+| **Total** | **10** | | |
+
+Dicas de nível 3 usadas: (critérios afetados)
 
 ## Pontos fortes
 
-## Lacunas e riscos
+## O que faltou
 
-## Como sistemas reais costumam resolver
+1. (mais grave primeiro)
 
-## Conceitos aprendidos nesta tentativa
+## Como chegar ao 10
 
-- [conceito](../../../../conceitos/conceito.md)
+- 
+
+## Solução de referência
+
+```mermaid
+flowchart LR
+```
+
+**Decisões principais e trade-offs:**
+
+**Onde a minha solução era uma alternativa válida:**
 
 ## Check final
 
 | Pergunta | Tipo | Resultado |
 |----------|------|-----------|
 
+## Conceitos aprendidos nesta tentativa
+
+- [conceito](../../../../conceitos/conceito.md)
+
 ## Comparação com tentativas anteriores
 
 (só ao refazer a etapa)
+
+| Critério | Tentativa anterior | Esta tentativa |
+|----------|--------------------|----------------|
 
 ## Mapa de habilidades depois desta tentativa
 

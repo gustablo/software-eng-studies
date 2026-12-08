@@ -33,8 +33,9 @@ Também dá para só conversar: perguntar um conceito, pedir uma dica, colar um 
 2. Eu desenho no [Excalidraw](https://excalidraw.com) e exporto para `imagens/` da tentativa como `desenho-v1.png` (com **Embed scene** ligado, o PNG reabre editável no Excalidraw).
 3. `/print` → feedback em forma de perguntas. Ajusto e salvo `desenho-v2.png`, `desenho-v3.png`... Cada versão fica guardada.
 4. Travei? Pergunto ou uso `/dica`.
-5. Reviravolta, revisão e check final.
-6. `/salvar` → tudo vai para o repositório com commit.
+5. Reviravolta e check final.
+6. **Nota de 0 a 10** por uma rubrica fixa (produto, requisitos, arquitetura, dados, escala, trade-offs, reviravolta), o que faltou, como chegar ao 10 e uma solução de referência. Tudo fica no `revisao.md` da tentativa, e a nota vai para [progresso/notas.md](progresso/notas.md), onde dá para ver a evolução.
+7. `/salvar` → tudo vai para o repositório com commit.
 
 ## Organização
 

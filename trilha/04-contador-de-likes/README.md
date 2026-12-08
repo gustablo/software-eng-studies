@@ -20,5 +20,5 @@ Replication, Consistency patterns, Eventual/Weak/Strong consistency, Horizontal 
 
 ## Tentativas
 
-| # | Data | Resultado | Pasta |
-|---|------|-----------|-------|
+| # | Data | Nota | Resultado | Pasta |
+|---|------|------|-----------|-------|

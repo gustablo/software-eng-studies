@@ -20,5 +20,5 @@ Throttling, Load balancers, Layer 4/7 load balancing, LB vs reverse proxy, Gatew
 
 ## Tentativas
 
-| # | Data | Resultado | Pasta |
-|---|------|-----------|-------|
+| # | Data | Nota | Resultado | Pasta |
+|---|------|------|-----------|-------|

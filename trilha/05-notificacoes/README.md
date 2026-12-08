@@ -20,5 +20,5 @@ Message queues, Task queues, Publisher/Subscriber, Competing consumers, Backgrou
 
 ## Tentativas
 
-| # | Data | Resultado | Pasta |
-|---|------|-----------|-------|
+| # | Data | Nota | Resultado | Pasta |
+|---|------|------|-----------|-------|

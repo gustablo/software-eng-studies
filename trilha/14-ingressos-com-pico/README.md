@@ -20,5 +20,5 @@ Queue-based load leveling, Priority queue, Busy database, Noisy neighbor, Perfor
 
 ## Tentativas
 
-| # | Data | Resultado | Pasta |
-|---|------|-----------|-------|
+| # | Data | Nota | Resultado | Pasta |
+|---|------|------|-----------|-------|

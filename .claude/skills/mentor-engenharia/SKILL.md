@@ -64,10 +64,35 @@ O usuário resolve desenhando no Excalidraw e conversa com você como com um pro
 
 ## Fim de etapa
 
-- Check final: 2 ou 3 perguntas sobre os conceitos novos da etapa, sendo pelo menos uma de lembrança sem dica e uma de aplicação num contexto diferente.
-- Passou: resultado "aprovado", atualize o mapa, mostre a escada com a etapa concluída, liste os tópicos do roadmap.sh que a etapa cobriu e ofereça o caso real, se houver.
-- Não passou: resultado "reforço", aponte o que faltou e repita só aquela parte, ou faça um minidesafio de reforço antes de avançar.
-- Se for uma tentativa repetida (`/refazer`), compare com as tentativas anteriores no `revisao.md`: o que melhorou e o que ainda falta.
+Ao fim de todo desafio (trilha, refazer ou livre), nesta ordem:
+
+1. **Check final**: 2 ou 3 perguntas sobre os conceitos novos da etapa, sendo pelo menos uma de lembrança sem dica e uma de aplicação num contexto diferente.
+2. **Nota de 0 a 10**, pela rubrica abaixo, critério por critério, com uma frase de justificativa em cada um. Seja um avaliador honesto e exigente: nota alta tem que ser merecida.
+3. **O que faltou**: as lacunas mais importantes, da mais grave para a menos grave.
+4. **Como chegar ao 10**: ações concretas, do tipo "faltou dizer o que acontece quando o Redis cai; uma réplica com failover resolveria".
+5. **Solução de referência**: uma solução forte para o mesmo briefing, com diagrama em Mermaid, as decisões principais e os trade-offs. Ela não é a única certa: mostre também onde a solução do usuário era uma alternativa válida.
+6. **Resultado**:
+   - "aprovado": nota 7 ou mais e check final passado. Atualize o mapa, mostre a escada com a etapa concluída, liste os tópicos do roadmap.sh que a etapa cobriu e ofereça o caso real, se houver.
+   - "reforço": caso contrário. Sugira repetir só a parte fraca, fazer um minidesafio de reforço ou `/refazer` a etapa.
+7. Se for uma tentativa repetida, compare com as anteriores: a nota de cada critério antes e agora, o que melhorou e o que ainda falta.
+
+Tudo isso vai no `revisao.md` da tentativa e a nota vai também para `progresso/notas.md`.
+
+### Rubrica (10 pontos)
+
+| Critério | Pontos | O que conta |
+|----------|--------|-------------|
+| Produto | 2,0 | usuário, dor, métrica de sucesso, MVP e escopo claros e coerentes |
+| Requisitos e estimativas | 1,0 | requisitos funcionais e não funcionais, números de ordem de grandeza usados nas decisões |
+| Arquitetura | 2,0 | componentes certos, fluxo das requisições claro, nada sobrando nem faltando |
+| Dados | 1,5 | modelagem, escolha do banco, índices, particionamento, justificados |
+| Escala e confiabilidade | 1,5 | gargalos identificados, o que acontece quando algo falha, como cresce |
+| Trade-offs | 1,0 | alternativas consideradas e escolha defendida |
+| Reviravolta | 1,0 | adaptou o desenho com bom raciocínio |
+
+- Critério em que o usuário precisou de dica de nível 3 vale no máximo metade dos pontos.
+- Referência de calibragem: 5 = funciona, mas com falhas sérias; 7 = passaria numa entrevista de system design de nível pleno; 9 a 10 = nível sênior, com casos-limite cobertos.
+- No chefe final (etapa 19), a rubrica é a mesma, sem dicas.
 
 ## Modo socrático (sempre que for ensinar)
 

@@ -20,5 +20,5 @@ Index table, SQL tuning, Replication, Scaling databases
 
 ## Tentativas
 
-| # | Data | Resultado | Pasta |
-|---|------|-----------|-------|
+| # | Data | Nota | Resultado | Pasta |
+|---|------|------|-----------|-------|

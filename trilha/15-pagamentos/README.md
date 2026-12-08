@@ -24,5 +24,5 @@ CAP theorem, Compensating transaction, Choreography, Event sourcing, CQRS, OWASP
 
 ## Tentativas
 
-| # | Data | Resultado | Pasta |
-|---|------|-----------|-------|
+| # | Data | Nota | Resultado | Pasta |
+|---|------|------|-----------|-------|

@@ -20,5 +20,5 @@ Horizontal scaling, Containers, Serverless, Twelve-factor apps, Scheduler agent 
 
 ## Tentativas
 
-| # | Data | Resultado | Pasta |
-|---|------|-----------|-------|
+| # | Data | Nota | Resultado | Pasta |
+|---|------|------|-----------|-------|

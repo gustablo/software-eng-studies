@@ -20,5 +20,5 @@ External config store, Telemetry, Time-series databases, Usage monitoring
 
 ## Tentativas
 
-| # | Data | Resultado | Pasta |
-|---|------|-----------|-------|
+| # | Data | Nota | Resultado | Pasta |
+|---|------|------|-----------|-------|

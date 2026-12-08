@@ -20,5 +20,5 @@ Caching, Cache-aside, Write-through, Write-behind, Refresh-ahead, CDN, Push/Pull
 
 ## Tentativas
 
-| # | Data | Resultado | Pasta |
-|---|------|-----------|-------|
+| # | Data | Nota | Resultado | Pasta |
+|---|------|------|-----------|-------|

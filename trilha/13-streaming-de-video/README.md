@@ -24,5 +24,5 @@ Pipes and filters, Availability in numbers, Availability patterns, Fail-over, Ge
 
 ## Tentativas
 
-| # | Data | Resultado | Pasta |
-|---|------|-----------|-------|
+| # | Data | Nota | Resultado | Pasta |
+|---|------|------|-----------|-------|

@@ -20,5 +20,5 @@ Search engines, Elasticsearch, Client/Web server/Application/Database caching
 
 ## Tentativas
 
-| # | Data | Resultado | Pasta |
-|---|------|-----------|-------|
+| # | Data | Nota | Resultado | Pasta |
+|---|------|------|-----------|-------|

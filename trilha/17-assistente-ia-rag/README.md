@@ -20,5 +20,5 @@ How LLMs work, Embeddings, Vectors, RAGs, Function calling, Agents, Structured o
 
 ## Tentativas
 
-| # | Data | Resultado | Pasta |
-|---|------|-----------|-------|
+| # | Data | Nota | Resultado | Pasta |
+|---|------|------|-----------|-------|
