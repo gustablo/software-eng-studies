@@ -35,8 +35,13 @@ Também dá para só conversar: perguntar um conceito, pedir uma dica, colar um 
 3. `/print` → feedback em forma de perguntas. Ajusto e salvo `desenho-v2.png`, `desenho-v3.png`... Cada versão fica guardada.
 4. Travei? Pergunto ou uso `/dica`.
 5. Reviravolta e check final.
-6. **Nota de 0 a 10** por uma rubrica fixa (produto, requisitos, arquitetura, dados, escala, trade-offs, reviravolta), o que faltou, como chegar ao 10 e uma solução de referência. Tudo fica no `revisao.md` da tentativa, e a nota vai para [progresso/notas.md](progresso/notas.md), onde dá para ver a evolução.
+6. Eu me dou uma nota primeiro (autoavaliação). Depois vem a **nota de 0 a 10** do mentor, por uma rubrica fixa (produto, requisitos, arquitetura, dados, escala, trade-offs, reviravolta), o que faltou, como chegar ao 10 e uma solução de referência. Cada nota cita o trecho da minha solução que a justifica, e no fim vem um exercício curto de reforço no meu ponto mais fraco. Tudo fica no `revisao.md` da tentativa, e a nota vai para [progresso/notas.md](progresso/notas.md), onde dá para ver a evolução.
 7. `/salvar` → tudo vai para o repositório com commit.
+
+## Ele questiona e não deixa esquecer
+
+- Durante o desenho, o mentor questiona cada decisão importante, inclusive as certas, como numa revisão de design. Saber defender uma boa escolha conta.
+- Cada conceito aprendido volta em forma de pergunta depois de 1, 3, 7, 14, 30 e 60 dias. Toda sessão começa pelas revisões vencidas.
 
 ## Tudo visual
 

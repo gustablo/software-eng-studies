@@ -65,7 +65,8 @@ for c in linhas_tabela(ler("progresso/notas.md")):
     if nota is None:
         continue
     notas.append({"data": c[0], "etapa": c[1], "tentativa": c[2],
-                  "crit": [num(x) for x in c[3:10]], "nota": nota, "resultado": c[11]})
+                  "crit": [num(x) for x in c[3:10]], "nota": nota, "resultado": c[11],
+                  "auto": num(c[12]) if len(c) > 12 else None})
 
 mapa = []
 for linha in ler("progresso/estado.md").splitlines():
@@ -74,6 +75,10 @@ for linha in ler("progresso/estado.md").splitlines():
         mapa.append((m.group(1).strip(), int(m.group(2))))
 
 conceitos = [c for c in linhas_tabela(ler("conceitos/README.md")) if c and c[0]]
+hoje = __import__("datetime").date.today().isoformat()
+vencidas = [c for c in conceitos if len(c) > 5 and c[5] and c[5] <= hoje]
+autos = [abs(d["auto"] - d["nota"]) for d in notas if d["auto"] is not None]
+calib = sum(autos) / len(autos) if autos else None
 sessoes = len([c for c in linhas_tabela(ler("progresso/historico.md")) if c and c[0]])
 estado = ler("progresso/estado.md")
 etapa_atual = re.search(r"\*\*Etapa atual:\*\*\s*(.+)", estado)
@@ -203,6 +208,8 @@ svg {{ width:100%; height:auto; }} .grade {{ fill:none; stroke:var(--ln); }} .me
   <div class="kpi"><b>{br(notas[-1]['nota']) if notas else '—'}</b><span>última nota</span></div>
   <div class="kpi"><b>{len(conceitos)}</b><span>conceitos aprendidos</span></div>
   <div class="kpi"><b>{sessoes}</b><span>sessões</span></div>
+  <div class="kpi"><b>{len(vencidas)}</b><span>revisões vencidas hoje</span></div>
+  <div class="kpi"><b>{('±' + br(calib)) if calib is not None else '—'}</b><span>erro da minha autoavaliação</span></div>
 </section>
 <div class="card prox" style="margin-bottom:16px"><h2>Próxima ação</h2>{esc(proxima.group(1).strip() if proxima else '—')}</div>
 <section class="grid">

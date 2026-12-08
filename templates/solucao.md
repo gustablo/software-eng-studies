@@ -41,6 +41,11 @@ flowchart LR
 | Decisão | Por quê | Trade-off |
 |---------|---------|-----------|
 
+## Decisões questionadas
+
+| Pergunta do mentor | Minha defesa | Mantive ou mudei? |
+|--------------------|--------------|-------------------|
+
 ## Iterações do desenho
 
 | Versão | Imagem | O que mudou | Feedback do mentor |

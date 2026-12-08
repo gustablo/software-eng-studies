@@ -1,21 +1,25 @@
 # Revisão do mentor — etapa NN, tentativa XX
 
 **Data:** AAAA-MM-DD
-**Nota:** X,X / 10
+**Nota:** X,X / 10 (minha autoavaliação: X,X)
 **Resultado:** aprovado | reforço
 
 ## Nota por critério
 
-| Critério | Pontos | Nota | Por quê |
-|----------|--------|------|---------|
-| Produto | 2,0 | | |
-| Requisitos e estimativas | 1,0 | | |
-| Arquitetura | 2,0 | | |
-| Dados | 1,5 | | |
-| Escala e confiabilidade | 1,5 | | |
-| Trade-offs | 1,0 | | |
-| Reviravolta | 1,0 | | |
-| **Total** | **10** | | |
+| Critério | Pontos | Minha nota | Nota do mentor | Evidência (trecho da minha solução) |
+|----------|--------|------------|----------------|-------------------------------------|
+| Produto | 2,0 | | | |
+| Requisitos e estimativas | 1,0 | | | |
+| Arquitetura | 2,0 | | | |
+| Dados | 1,5 | | | |
+| Escala e confiabilidade | 1,5 | | | |
+| Trade-offs | 1,0 | | | |
+| Reviravolta | 1,0 | | | |
+| **Total** | **10** | | | |
+
+**O que eu achava que tinha faltado:**
+
+**Onde me superestimei ou me subestimei:**
 
 Dicas de nível 3 usadas: (critérios afetados)
 
@@ -38,6 +42,10 @@ flowchart LR
 **Decisões principais e trade-offs:**
 
 **Onde a minha solução era uma alternativa válida:**
+
+## Exercício de reforço
+
+(10 a 15 minutos, focado no critério mais fraco)
 
 ## Check final
 

@@ -28,6 +28,10 @@ Produto                 ░░░░░  0/5
 
 - (nenhuma ainda)
 
+## Exercícios de reforço pendentes
+
+- (nenhum ainda)
+
 ## Próxima ação
 
 Rodar `/estudar` para fazer o diagnóstico e começar a trilha.
