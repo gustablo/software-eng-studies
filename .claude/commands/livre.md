@@ -1,5 +1,5 @@
 ---
-description: Desafio avulso fora da trilha (ex.: /livre WhatsApp)
+description: Desafio avulso fora da trilha. Use quando o usuário pedir 'um desafio de X', 'algo fora da trilha' ou 'um desafio de produto'.
 argument-hint: tema do desafio (opcional)
 ---
 

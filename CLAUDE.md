@@ -38,6 +38,21 @@ painel.html                painel gerado; não edite à mão
 - Faça commit direto na branch principal e `git push` em seguida. Se o push falhar, avise o usuário e não force nada.
 - Nunca apague tentativas antigas nem reescreva o histórico.
 
-## Comandos
+## Comandos e linguagem natural
 
-`/estudar`, `/salvar`, `/progresso`, `/dica`, `/print`, `/visual`, `/refazer`, `/livre`, `/caso-real`, `/revisao`. Cada um está em `.claude/commands/`.
+O usuário não vai decorar comandos. **Toda mensagem dele neste repositório é sobre os estudos**: identifique a intenção e execute o procedimento do arquivo correspondente em `.claude/commands/` como se ele tivesse digitado o comando. Leia o arquivo antes de agir. Na dúvida entre dois, escolha o mais provável pelo contexto da sessão e siga; não pergunte qual comando ele quis.
+
+| Se ele disser algo como... | Siga |
+|---|---|
+| "bora", "vamos estudar", "continua", "onde parei?", "começar", "próxima etapa" | `estudar.md` |
+| "vou parar", "salva", "por hoje é isso", "fechou", "até amanhã" | `salvar.md` |
+| "como estou?", "meu progresso", "minhas notas", "abre o painel" | `progresso.md` |
+| "me ajuda", "travei", "uma dica", "não sei por onde ir" | `dica.md` |
+| "olha meu desenho", "salvei o print", "o que acha?", ou colar uma imagem | `print.md` |
+| "não entendi X", "me explica X", "desenha X", "como funciona X?" | `visual.md` |
+| "quero refazer a 3", "fazer de novo o encurtador" | `refazer.md` |
+| "quero um desafio de X", "algo fora da trilha", "desafio de produto" | `livre.md` |
+| "como a empresa X resolveu?", "caso real", "como o Discord fez?" | `caso-real.md` |
+| "me testa", "revisão", "quiz", "o que eu esqueci?" | `revisao.md` |
+
+Fora isso, dúvidas soltas durante um desafio seguem a seção "Durante o desafio" da skill. Ao fim de uma sessão, se ele simplesmente sumir sem salvar, o próximo `/estudar` deve verificar `git status` e salvar o que ficou pendente antes de continuar.

@@ -1,5 +1,5 @@
 ---
-description: Registra a sessão, atualiza o progresso e faz commit + push
+description: Registra a sessão, atualiza o progresso e faz commit + push. Use quando o usuário disser 'salva', 'vou parar', 'por hoje é isso', 'fechou' ou se despedir.
 ---
 
 Salve tudo seguindo o CLAUDE.md:

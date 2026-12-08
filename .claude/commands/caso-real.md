@@ -1,5 +1,5 @@
 ---
-description: Estudo de caso de uma decisão real de uma empresa
+description: Estudo de caso de uma decisão real de uma empresa. Use quando o usuário perguntar 'como a empresa X resolveu?', 'como o Discord fez?' ou pedir um caso real.
 argument-hint: empresa ou tema (opcional)
 ---
 

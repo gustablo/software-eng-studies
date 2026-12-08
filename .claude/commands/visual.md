@@ -1,5 +1,5 @@
 ---
-description: Explica um conceito ou fluxo de forma visual (ex.: /visual sharding)
+description: Explica um conceito ou fluxo com diagramas e cria a nota visual. Use quando o usuário disser 'não entendi X', 'me explica X', 'desenha X' ou 'como funciona X?'.
 argument-hint: conceito, fluxo ou parte do desafio
 ---
 

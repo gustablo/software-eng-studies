@@ -1,5 +1,5 @@
 ---
-description: Nova tentativa de uma etapa (ex.: /refazer 03)
+description: Nova tentativa de uma etapa já feita, sem apagar as anteriores. Use quando o usuário disser 'quero refazer a 3' ou 'fazer de novo o encurtador'.
 argument-hint: número da etapa
 ---
 

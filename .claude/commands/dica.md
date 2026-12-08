@@ -1,5 +1,5 @@
 ---
-description: Pede uma dica no desafio atual (sobe um degrau a cada pedido)
+description: Dá uma dica no desafio atual, subindo um degrau a cada pedido. Use quando o usuário disser 'travei', 'me ajuda', 'uma dica' ou 'não sei por onde ir' durante um desafio.
 argument-hint: sobre o que é a dúvida (opcional)
 ---
 

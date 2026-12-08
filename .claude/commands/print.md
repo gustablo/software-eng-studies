@@ -1,5 +1,5 @@
 ---
-description: Revisa a versão mais nova do desenho em imagens/
+description: Dá feedback na versão mais nova do desenho em imagens/. Use quando o usuário colar uma imagem, disser 'olha meu desenho', 'salvei o print' ou perguntar 'o que acha?' sobre a solução.
 argument-hint: nome do arquivo ou pergunta sobre o desenho (opcional)
 ---
 

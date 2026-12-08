@@ -1,5 +1,5 @@
 ---
-description: Mostra a escada da trilha e o mapa de habilidades
+description: Mostra a escada, o mapa de habilidades, as notas e atualiza o painel. Use quando o usuário perguntar 'como estou?', 'meu progresso', 'minhas notas' ou pedir o painel.
 ---
 
 Rode `python3 scripts/painel.py` (atualiza só o `painel.html`) e diga ao usuário para abrir o `painel.html` no navegador, onde estão a escada, o radar de habilidades e os gráficos de notas. Depois leia `progresso/estado.md` e `trilha/README.md` e mostre no terminal, sem alterar nenhum outro arquivo:

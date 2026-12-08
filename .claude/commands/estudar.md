@@ -1,5 +1,5 @@
 ---
-description: Começa ou continua a trilha de estudos de onde parou
+description: Começa ou continua os estudos de onde parou. Use quando o usuário disser 'bora', 'vamos estudar', 'continua', 'onde parei', 'próxima etapa' ou abrir a sessão sem dizer mais nada.
 ---
 
 Sessão de estudo. Use a skill mentor-engenharia e siga o CLAUDE.md.

@@ -1,5 +1,5 @@
 ---
-description: Bateria rápida de revisão sobre o que já foi estudado
+description: Bateria rápida de revisão do que já foi estudado. Use quando o usuário disser 'me testa', 'revisão', 'quiz' ou 'o que eu esqueci?'.
 ---
 
 Revisão espaçada. Use a skill mentor-engenharia.
