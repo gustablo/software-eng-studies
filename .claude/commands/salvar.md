@@ -1,0 +1,17 @@
+---
+description: Registra a sessão, atualiza o progresso e faz commit + push
+---
+
+Salve tudo seguindo o CLAUDE.md:
+
+1. Complete o `solucao.md` (e o `revisao.md`, se a tentativa fechou) da tentativa atual com o que aconteceu desde o último registro.
+2. Procure imagens novas na pasta `imagens/` da tentativa e referencie-as no `solucao.md`.
+3. Crie ou atualize as notas em `conceitos/` dos conceitos ensinados nesta sessão.
+4. Atualize os status nos READMEs da etapa e da trilha, se mudaram.
+5. Atualize `progresso/estado.md`: etapa atual, tentativa atual, fase em que paramos, mapa de habilidades, lacunas abertas e próxima ação.
+6. Adicione uma linha em `progresso/historico.md`.
+7. `git add -A`, commit com a mensagem no formato do CLAUDE.md e `git push`.
+
+No fim, diga em 2 ou 3 linhas o que foi salvo e qual é a próxima ação.
+
+$ARGUMENTS

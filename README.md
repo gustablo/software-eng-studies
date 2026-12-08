@@ -1,0 +1,53 @@
+# software-eng-studies
+
+Meus estudos de **system design** e **produto**, com o Claude como mentor socrático.
+
+Em vez de decorar teoria, eu subo uma escada de 19 desafios de system design: do encurtador de links ao Pix, ao Google Docs e a um assistente com IA. Cada degrau traz conceitos novos, cobra os anteriores e me obriga a pensar como produto antes de pensar em arquitetura. A trilha cobre os roadmaps de [System Design](https://roadmap.sh/system-design) e [Backend](https://roadmap.sh/backend) do roadmap.sh.
+
+Tudo o que eu faço fica registrado aqui: cada tentativa de cada problema, os diagramas, a revisão do mentor, os conceitos aprendidos e o meu progresso.
+
+## Como usar
+
+1. Abra o terminal na pasta do repositório e rode `claude`.
+2. Digite um comando:
+
+| Comando | O que faz |
+|---------|-----------|
+| `/estudar` | Começa do zero (com diagnóstico) ou continua exatamente de onde parei |
+| `/salvar` | Registra tudo, atualiza o progresso e faz commit + push |
+| `/progresso` | Mostra a escada e o mapa de habilidades |
+| `/dica` | Dica no desafio atual: 1ª é uma pergunta, 2ª a direção, 3ª a resposta |
+| `/print` | Feedback na versão mais nova do meu desenho em `imagens/` |
+| `/refazer 03` | Nova tentativa de uma etapa já feita (a anterior fica guardada) |
+| `/livre WhatsApp` | Desafio avulso, fora da trilha |
+| `/caso-real` | Estudo de caso de uma empresa real, ligado à última etapa |
+| `/revisao` | Bateria rápida de perguntas sobre o que já estudei |
+
+Durante a sessão também valem: "mais difícil", "mais fácil" e "só me fala" (resposta direta, sem modo socrático).
+
+Também dá para só conversar: perguntar um conceito, pedir uma dica, colar um print. O mentor responde como professor, com perguntas, sem entregar a solução.
+
+### Fluxo de um desafio
+
+1. `/estudar` → o mentor apresenta o problema e começa pelas perguntas de produto.
+2. Eu desenho no [Excalidraw](https://excalidraw.com) e exporto para `imagens/` da tentativa como `desenho-v1.png` (com **Embed scene** ligado, o PNG reabre editável no Excalidraw).
+3. `/print` → feedback em forma de perguntas. Ajusto e salvo `desenho-v2.png`, `desenho-v3.png`... Cada versão fica guardada.
+4. Travei? Pergunto ou uso `/dica`.
+5. Reviravolta, revisão e check final.
+6. `/salvar` → tudo vai para o repositório com commit.
+
+## Organização
+
+```
+progresso/        estado atual e histórico de sessões
+trilha/           os 19 degraus; cada um com as suas tentativas versionadas
+livres/           desafios avulsos
+casos-reais/      estudos de caso
+conceitos/        uma nota por conceito aprendido, para revisar
+templates/        modelos usados pelo mentor
+.claude/          a skill do mentor e os comandos
+```
+
+## A trilha
+
+Veja [trilha/README.md](trilha/README.md).
