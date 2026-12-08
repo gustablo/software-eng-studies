@@ -2,14 +2,16 @@
 description: Começa ou continua os estudos de onde parou. Use quando o usuário disser 'bora', 'vamos estudar', 'continua', 'onde parei', 'próxima etapa' ou abrir a sessão sem dizer mais nada.
 ---
 
-Sessão de estudo. Use a skill mentor-engenharia e siga o CLAUDE.md.
+Sessão de estudo. Use a skill mentor-engenharia e siga o CLAUDE.md. **Não pergunte o que o usuário quer estudar**: siga o roteiro da seção "A jornada" da skill.
 
-1. Leia `progresso/estado.md` e as últimas linhas de `progresso/historico.md`. Se `git status` mostrar mudanças não salvas de uma sessão anterior, salve-as primeiro (procedimento do `/salvar`).
-2. Se já houver conceitos estudados, comece pelas revisões vencidas de `conceitos/README.md` (até 3 perguntas, seção "Repetição espaçada" da skill). Se houver exercício de reforço pendente em `progresso/estado.md`, ofereça-o antes de seguir.
-3. **Se ainda não houver diagnóstico** (etapa atual vazia): dê as boas-vindas em uma frase, faça o diagnóstico (4 a 6 perguntas variadas, uma por vez), decida a etapa de partida (na dúvida, a 01), grave o mapa inicial em `progresso/estado.md` e comece a etapa.
-4. **Se houver uma tentativa em andamento**: leia o `solucao.md` dela, resuma em 2 ou 3 linhas onde paramos e continue exatamente da fase seguinte.
-5. **Se a última etapa foi concluída**: mostre a escada, leia o README da próxima etapa, crie a pasta da nova tentativa e comece pelo aquecimento.
+1. Leia `progresso/estado.md`, as últimas linhas de `progresso/historico.md` e `jornada.md`. Se `git status` mostrar mudanças não salvas de uma sessão anterior, salve-as primeiro (procedimento do `/salvar`).
+2. **Primeira vez** (sem diagnóstico): dê as boas-vindas em uma frase, faça o diagnóstico (4 a 6 perguntas variadas, uma por vez), decida a etapa de partida da trilha (na dúvida, a 01), grave o mapa inicial e siga para o item principal. Missões nunca são puladas pelo diagnóstico.
+3. **Demais vezes**, nesta ordem, sem pedir permissão para cada passo:
+   - revisões vencidas (até 3 perguntas);
+   - exercício de reforço pendente, se houver (ofereça; ele pode pular);
+   - rodada de reunião;
+   - item principal: continue a tentativa em andamento a partir da fase seguinte (resuma em 2 linhas onde paramos), ou comece o primeiro item não concluído de `jornada.md`, criando a pasta da nova tentativa.
 
-Grave o progresso enquanto avança. Quando o usuário disser que vai parar, rode o mesmo procedimento do `/salvar`.
+Grave o progresso enquanto avança. Quando o usuário disser que vai parar, rode o procedimento do `/salvar`.
 
 $ARGUMENTS

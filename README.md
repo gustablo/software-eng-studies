@@ -2,7 +2,7 @@
 
 Meus estudos de **system design** e **produto**, com o Claude como mentor socrático.
 
-Em vez de decorar teoria, eu subo uma escada de 19 desafios de system design: do encurtador de links ao Pix, ao Google Docs e a um assistente com IA. Cada degrau traz conceitos novos, cobra os anteriores e me obriga a pensar como produto antes de pensar em arquitetura. A trilha cobre os roadmaps de [System Design](https://roadmap.sh/system-design) e [Backend](https://roadmap.sh/backend) do roadmap.sh.
+Em vez de decorar teoria, eu sigo uma [jornada](jornada.md) única: 19 desafios de system design (do encurtador de links ao Pix, ao Google Docs e a um assistente com IA) com 8 missões sêniores intercaladas (incidente às 3h, migração sem downtime, RFC defendida em reunião, DDD, custo de cloud, discovery de produto...). Cada passo cobra os anteriores e me obriga a pensar como produto antes de pensar em arquitetura. Eu nunca escolho o que estudar: é só entrar e dizer "bora". A trilha cobre os roadmaps de [System Design](https://roadmap.sh/system-design) e [Backend](https://roadmap.sh/backend) do roadmap.sh.
 
 Tudo o que eu faço fica registrado aqui: cada tentativa de cada problema, os diagramas, a revisão do mentor, os conceitos aprendidos e o meu progresso.
 
@@ -38,8 +38,15 @@ Também dá para só conversar: perguntar um conceito, pedir uma dica, colar um 
 6. Eu me dou uma nota primeiro (autoavaliação). Depois vem a **nota de 0 a 10** do mentor, por uma rubrica fixa (produto, requisitos, arquitetura, dados, escala, trade-offs, reviravolta), o que faltou, como chegar ao 10 e uma solução de referência. Cada nota cita o trecho da minha solução que a justifica, e no fim vem um exercício curto de reforço no meu ponto mais fraco. Tudo fica no `revisao.md` da tentativa, e a nota vai para [progresso/notas.md](progresso/notas.md), onde dá para ver a evolução.
 7. `/salvar` → tudo vai para o repositório com commit.
 
+## Toda sessão
+
+1. Revisão rápida dos conceitos que estão para ser esquecidos.
+2. **Rodada de reunião** (2 a 3 minutos): o mentor apresenta uma proposta como um colega numa reunião e eu levanto perguntas e opiniões na hora. Treino para falar mais nas reuniões de verdade. As boas perguntas vão para [perguntas-coringa.md](perguntas-coringa.md).
+3. O próximo item da jornada, ou continuar o que parei.
+
 ## Ele questiona e não deixa esquecer
 
+- No fim de cada desafio, a revisão é invertida: eu tenho que achar os pontos fracos da solução de referência.
 - Durante o desenho, o mentor questiona cada decisão importante, inclusive as certas, como numa revisão de design. Saber defender uma boa escolha conta.
 - Cada conceito aprendido volta em forma de pergunta depois de 1, 3, 7, 14, 30 e 60 dias. Toda sessão começa pelas revisões vencidas.
 

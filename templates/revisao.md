@@ -43,6 +43,10 @@ flowchart LR
 
 **Onde a minha solução era uma alternativa válida:**
 
+## Revisão invertida
+
+Os pontos fracos que eu achei na solução de referência, e o comentário do mentor.
+
 ## Exercício de reforço
 
 (10 a 15 minutos, focado no critério mais fraco)

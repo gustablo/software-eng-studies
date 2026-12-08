@@ -2,7 +2,7 @@
 
 > Arquivo mantido pelo mentor. Ele é lido no início de cada `/estudar`.
 
-**Etapa atual:** — (diagnóstico pendente)
+**Item atual da jornada:** — (diagnóstico pendente)
 **Tentativa atual:** —
 **Fase em que parou:** —
 **Última sessão:** —
@@ -11,6 +11,8 @@
 
 ```
 Fundamentos             ░░░░░  0/5
+Operação                ░░░░░  0/5
+Comunicação/influência  ░░░░░  0/5
 APIs e comunicação      ░░░░░  0/5
 Bancos de dados         ░░░░░  0/5
 Cache e CDN             ░░░░░  0/5

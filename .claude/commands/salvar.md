@@ -7,7 +7,7 @@ Salve tudo seguindo o CLAUDE.md:
 1. Complete o `solucao.md` (e o `revisao.md`, se a tentativa fechou) da tentativa atual com o que aconteceu desde o último registro.
 2. Procure imagens novas na pasta `imagens/` da tentativa e referencie-as no `solucao.md`.
 3. Crie ou atualize as notas em `conceitos/` dos conceitos ensinados nesta sessão.
-4. Atualize os status nos READMEs da etapa e da trilha, se mudaram.
+4. Atualize os status nos READMEs do item (etapa ou missão) e dos índices (`trilha/README.md` ou `senior/README.md`), se mudaram. Registre a rodada de reunião da sessão em `progresso/reunioes.md`, se ainda não estiver lá.
 5. Atualize `progresso/estado.md`: etapa atual, tentativa atual, fase em que paramos, mapa de habilidades, lacunas abertas e próxima ação.
 6. Adicione uma linha em `progresso/historico.md`.
 7. Rode `python3 scripts/painel.py` para atualizar o `painel.html`.

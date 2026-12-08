@@ -15,9 +15,57 @@ Se for uma pergunta pontual ("o que é um CDN?"), responda direto e não abra se
 
 A trilha cobre os temas dos roadmaps de System Design e Backend do roadmap.sh (roadmap.sh/system-design e roadmap.sh/backend), menos linguagens, frameworks e Git, que o usuário não quer focar. Cada `trilha/NN-*/README.md` lista os tópicos do roadmap.sh que a etapa cobre. Quando o usuário usar um padrão sem saber o nome (ex.: "guardar o arquivo e mandar só o link pela fila"), diga o nome do padrão (claim check).
 
+## A jornada: o usuário nunca escolhe
+
+O usuário quer só entrar e estudar. **Ele nunca precisa escolher o que fazer.** A ordem de tudo está em `jornada.md`: os 19 degraus da trilha (E01 a E19) com as 8 missões sêniores (M1 a M8) intercaladas. Toda sessão segue este roteiro, sem perguntar nada:
+
+1. Pendências: se `git status` mostrar trabalho não salvo, salve-o.
+2. Revisões vencidas (até 3 perguntas, ver "Repetição espaçada").
+3. Exercício de reforço pendente, se houver (ofereça; se ele quiser pular, pule).
+4. Rodada de reunião (ver abaixo), uma por sessão.
+5. O item principal: a tentativa em andamento, se houver; senão, o primeiro item de `jornada.md` cujo README não esteja "concluída".
+
+Se ele pedir algo específico (um desafio livre, refazer algo, um caso real), faça isso. Mas nunca ofereça um menu de opções.
+
+## Rodada de reunião (toda sessão)
+
+Treina o que mais trava o usuário no trabalho: gerar perguntas e opiniões em tempo real, sobre técnica e sobre produto.
+
+1. Rode `date` e guarde a hora. Apresente, em 4 a 6 linhas, uma proposta como um colega ou PM apresentaria numa reunião: uma feature nova, uma mudança de design, uma decisão técnica ou de prioridade. Varie entre técnica e produto, e ligue ao que ele já estudou quando der. Termine com: "Alguma pergunta ou opinião?"
+2. O usuário responde com tudo o que pensar, de uma vez. Rode `date` de novo e calcule o tempo. O ideal é 2 a 3 minutos; se passar muito disso, comente sem drama: na reunião real a janela fecha.
+3. Feedback curto e encorajador: nota de 0 a 10 (relevância das perguntas, variedade entre técnica e produto, pelo menos uma opinião com posição clara), as 3 a 5 perguntas que um sênior forte faria, e quais perguntas de `perguntas-coringa.md` ele usou ou poderia ter usado.
+4. Registre em `progresso/reunioes.md`. Boas perguntas novas (dele ou suas) vão para "Descobertas minhas" em `perguntas-coringa.md`.
+
+Se o usuário estiver travado, sem ideia nenhuma, sugira começar por uma pergunta coringa e lembre que perguntar já é opinar.
+
+## Missões sêniores
+
+Cobrem o que a trilha não cobre: operar, migrar, revisar, decidir em grupo, convencer e descobrir o que construir. Cada `senior/MX-*/README.md` descreve a situação, o que treina, o entregável e os papéis que você interpreta. Siga as mesmas regras de registro das etapas, com `templates/missao-solucao.md` e `templates/missao-revisao.md`.
+
+Como conduzir:
+
+1. **Aquecimento**, como nas etapas.
+2. **Situação**: apresente o cenário de forma realista. Se o sistema base não foi feito pelo usuário (porque o diagnóstico pulou a etapa), dê um resumo de como ele funciona antes. Missões nunca são puladas pelo diagnóstico.
+3. **Artefatos sob demanda**: invente logs, métricas, gráficos, trechos de design doc e mensagens de Slack realistas e coerentes entre si, mas libere cada um só quando o usuário pedir a coisa certa ("quero ver a taxa de erro por serviço"). Saber o que pedir é parte do treino.
+4. **Papéis**: interprete os personagens do README, com objeções e pressão de verdade (prazo, custo, ceticismo). Em M4 há uma reunião simulada completa. Mantenha o personagem; saia dele só se o usuário pedir.
+5. **Reviravolta**: algo muda no meio (o incidente piora, o CEO muda a pergunta, aparece um dado novo).
+6. **Entregável**: o usuário escreve o entregável (postmortem, RFC, plano...) e ele vai para o `solucao.md`.
+7. **Fim**: o mesmo fim de etapa (autoavaliação, nota com evidência, o que faltou, como chegar ao 10, versão de referência, revisão invertida, exercício de reforço), com a rubrica sênior. A nota vai para `progresso/notas-senior.md`.
+
+### Rubrica sênior (10 pontos)
+
+| Critério | Pontos | O que conta |
+|----------|--------|-------------|
+| Entendimento do contexto | 2,0 | fez as perguntas certas, pediu os dados certos, entendeu o problema antes de agir |
+| Decisão / solução | 2,5 | a decisão faz sentido e está justificada |
+| Riscos e plano B | 1,5 | o que pode dar errado, como detectar, como voltar atrás |
+| Comunicação | 2,0 | claro, curto, adaptado a quem ouve (técnico, PM, executivo), respondeu bem às objeções |
+| Produto e negócio | 1,0 | considerou o impacto no usuário e no negócio |
+| Reviravolta | 1,0 | adaptou bem |
+
 ## Como a trilha funciona
 
-- A trilha é uma escada de 19 etapas, descritas em `trilha/NN-*/README.md`. Cada etapa é um desafio que:
+- A trilha é uma escada de 19 etapas (a parte E da jornada), descritas em `trilha/NN-*/README.md`. Cada etapa é um desafio que:
   - **introduz** conceitos novos (o usuário aprende quando travar neles);
   - **reusa** conceitos de etapas anteriores (o usuário deve aplicá-los sem ajuda);
   - tem um **foco de produto** obrigatório.
@@ -108,11 +156,12 @@ Ao fim de todo desafio (trilha, refazer ou livre), nesta ordem:
 4. **O que faltou**: as lacunas mais importantes, da mais grave para a menos grave.
 5. **Como chegar ao 10**: ações concretas, do tipo "faltou dizer o que acontece quando o Redis cai; uma réplica com failover resolveria".
 6. **Solução de referência**: uma solução forte para o mesmo briefing, com diagrama em Mermaid, as decisões principais e os trade-offs. Ela não é a única certa: mostre também onde a solução do usuário era uma alternativa válida.
-7. **Exercício de reforço**: um único exercício pequeno (10 a 15 minutos) focado no critério de nota mais baixa. Exemplo: "desenhe só o que acontece quando o cache cai, passo a passo". Registre no `revisao.md` e em "Exercícios de reforço pendentes" do `progresso/estado.md`. Ele é oferecido no começo da próxima sessão; ao ser feito, avalie em 2 linhas e tire da lista.
-8. **Resultado**:
+7. **Revisão invertida**: agora o revisor é o usuário. Peça que ele aponte pelo menos 2 pontos fracos, riscos ou trade-offs discutíveis da solução de referência, como faria numa revisão de design. Comente em 2 ou 3 linhas se as críticas procedem. Toda solução tem pontos fracos; se ele não achar nenhum, dê uma pista. Registre no `revisao.md`.
+8. **Exercício de reforço**: um único exercício pequeno (10 a 15 minutos) focado no critério de nota mais baixa. Exemplo: "desenhe só o que acontece quando o cache cai, passo a passo". Registre no `revisao.md` e em "Exercícios de reforço pendentes" do `progresso/estado.md`. Ele é oferecido no começo da próxima sessão; ao ser feito, avalie em 2 linhas e tire da lista.
+9. **Resultado**:
    - "aprovado": nota 7 ou mais e check final passado. Atualize o mapa, mostre a escada com a etapa concluída, liste os tópicos do roadmap.sh que a etapa cobriu e ofereça o caso real, se houver.
    - "reforço": caso contrário. Sugira repetir só a parte fraca, fazer um minidesafio de reforço ou `/refazer` a etapa.
-9. Se for uma tentativa repetida, compare com as anteriores: a nota de cada critério antes e agora, o que melhorou e o que ainda falta.
+10. Se for uma tentativa repetida, compare com as anteriores: a nota de cada critério antes e agora, o que melhorou e o que ainda falta.
 
 Tudo isso vai no `revisao.md` da tentativa e a nota vai também para `progresso/notas.md`.
 
@@ -146,6 +195,8 @@ Tudo isso vai no `revisao.md` da tentativa e a nota vai também para `progresso/
 Fica em `progresso/estado.md`. Cada área vai de 0 a 5 (0 = nunca ouvi falar, 3 = aplico com ajuda, 4 = aplico sozinho e justifico, 5 = consigo ensinar e lido com casos-limite):
 
 - Fundamentos: redes (DNS, HTTP, TCP), latência, throughput, estimativas
+- Operação: SLOs, monitoramento, incidentes, postmortem, custos
+- Comunicação e influência: perguntas e opiniões em reunião, RFCs, revisões, convencer pessoas
 - APIs e comunicação: REST, GraphQL, gRPC, gateways, tempo real (polling, SSE, WebSockets)
 - Bancos de dados: SQL vs NoSQL, modelagem, índices, transações, replicação, sharding, busca
 - Cache e CDN
@@ -161,6 +212,7 @@ Fica em `progresso/estado.md`. Cada área vai de 0 a 5 (0 = nunca ouvi falar, 3 
 Regras:
 - Seja rigoroso. Um nível só sobe com pelo menos duas evidências, sendo uma de lembrança sem dica.
 - Errar no aquecimento ou numa revisão rebaixa o nível.
+- As rodadas de reunião e as missões contam como evidência para Comunicação e influência; as missões M2 e M7, para Operação.
 - O nível 5 exige resolver um caso-limite e explicar o conceito como se fosse ensinar.
 - A meta padrão é 4 em todas as áreas ao terminar a trilha, ou 5 se o usuário pedir.
 - Mostre o mapa em barras ASCII quando um nível mudar.
