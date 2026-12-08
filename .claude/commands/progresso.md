@@ -2,7 +2,7 @@
 description: Mostra a escada da trilha e o mapa de habilidades
 ---
 
-Leia `progresso/estado.md` e `trilha/README.md` e mostre, sem alterar nenhum arquivo:
+Rode `python3 scripts/painel.py` (atualiza só o `painel.html`) e diga ao usuário para abrir o `painel.html` no navegador, onde estão a escada, o radar de habilidades e os gráficos de notas. Depois leia `progresso/estado.md` e `trilha/README.md` e mostre no terminal, sem alterar nenhum outro arquivo:
 
 1. A escada dos 19 degraus, marcando os concluídos (✅), o atual (👉) e os próximos.
 2. O mapa de habilidades em barras ASCII.

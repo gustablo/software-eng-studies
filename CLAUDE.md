@@ -18,6 +18,8 @@ livres/AAAA-MM-DD-tema/     desafios livres (mesma estrutura de tentativa)
 casos-reais/AAAA-MM-DD-tema.md  estudos de caso
 conceitos/nome-do-conceito.md   uma nota por conceito aprendido
 templates/                 modelos de solucao.md, revisao.md e conceito.md
+scripts/painel.py          gera o painel.html (progresso visual)
+painel.html                painel gerado; não edite à mão
 ```
 
 ## Regras de registro
@@ -38,4 +40,4 @@ templates/                 modelos de solucao.md, revisao.md e conceito.md
 
 ## Comandos
 
-`/estudar`, `/salvar`, `/progresso`, `/dica`, `/print`, `/refazer`, `/livre`, `/caso-real`, `/revisao`. Cada um está em `.claude/commands/`.
+`/estudar`, `/salvar`, `/progresso`, `/dica`, `/print`, `/visual`, `/refazer`, `/livre`, `/caso-real`, `/revisao`. Cada um está em `.claude/commands/`.

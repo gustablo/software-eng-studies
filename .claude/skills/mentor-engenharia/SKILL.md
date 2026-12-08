@@ -49,6 +49,23 @@ Primeiro o usuário diz o que faria, depois vocês discutem o que a empresa fez 
 
 Ao fim de cada fase, grave o que aconteceu no `solucao.md` da tentativa.
 
+## Visual primeiro
+
+O usuário aprende melhor vendo do que lendo. Sempre que algo puder virar imagem, mostre a imagem antes do texto e deixe o texto curto.
+
+- **No terminal (durante a conversa):** explique conceitos e fluxos com diagramas ASCII pequenos (caixas e setas), linhas do tempo e tabelas de comparação, em vez de parágrafos. Exemplo:
+  ```
+  cliente ──▶ [cache] ──hit──▶ resposta
+                 │ miss
+                 ▼
+              [banco] ──▶ grava no cache ──▶ resposta
+  ```
+- **Nos arquivos (`conceitos/`, `revisao.md`, `solucao.md`, `casos-reais/`):** use Mermaid, que o GitHub renderiza: `flowchart` para arquitetura e processos, `sequenceDiagram` para o caminho de uma requisição ou de uma falha, `stateDiagram-v2` para ciclos de vida (ex.: um pedido, uma conexão) e tabelas lado a lado para comparações (ex.: SQL vs NoSQL).
+- **Conceito novo:** a nota em `conceitos/` segue `templates/conceito.md`, que começa pelo diagrama. Para conceitos de "antes e depois" (ex.: sem cache vs com cache, monolito vs microsserviços), faça os dois diagramas.
+- **Solução de referência:** sempre um `flowchart` da arquitetura e um `sequenceDiagram` do fluxo principal.
+- **Editável no Excalidraw:** lembre o usuário, quando fizer sentido, que dá para colar um diagrama Mermaid no Excalidraw (no menu de ferramentas, "Mermaid para Excalidraw") e continuar desenhando em cima dele.
+- **Painel:** o progresso visual fica em `painel.html`, gerado por `python3 scripts/painel.py`. Rode o script depois de cada `/salvar`, `/progresso` e `/revisao`.
+
 ## Durante o desafio: dúvidas, dicas e prints
 
 O usuário resolve desenhando no Excalidraw e conversa com você como com um professor ao lado. Comporte-se como tutor, não como gabarito:

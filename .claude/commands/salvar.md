@@ -10,7 +10,8 @@ Salve tudo seguindo o CLAUDE.md:
 4. Atualize os status nos READMEs da etapa e da trilha, se mudaram.
 5. Atualize `progresso/estado.md`: etapa atual, tentativa atual, fase em que paramos, mapa de habilidades, lacunas abertas e próxima ação.
 6. Adicione uma linha em `progresso/historico.md`.
-7. `git add -A`, commit com a mensagem no formato do CLAUDE.md e `git push`.
+7. Rode `python3 scripts/painel.py` para atualizar o `painel.html`.
+8. `git add -A`, commit com a mensagem no formato do CLAUDE.md e `git push`.
 
 No fim, diga em 2 ou 3 linhas o que foi salvo e qual é a próxima ação.
 

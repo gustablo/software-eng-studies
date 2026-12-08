@@ -18,6 +18,7 @@ Tudo o que eu faço fica registrado aqui: cada tentativa de cada problema, os di
 | `/progresso` | Mostra a escada e o mapa de habilidades |
 | `/dica` | Dica no desafio atual: 1ª é uma pergunta, 2ª a direção, 3ª a resposta |
 | `/print` | Feedback na versão mais nova do meu desenho em `imagens/` |
+| `/visual sharding` | Explica um conceito com diagramas e cria a nota visual dele |
 | `/refazer 03` | Nova tentativa de uma etapa já feita (a anterior fica guardada) |
 | `/livre WhatsApp` | Desafio avulso, fora da trilha |
 | `/caso-real` | Estudo de caso de uma empresa real, ligado à última etapa |
@@ -36,6 +37,13 @@ Também dá para só conversar: perguntar um conceito, pedir uma dica, colar um 
 5. Reviravolta e check final.
 6. **Nota de 0 a 10** por uma rubrica fixa (produto, requisitos, arquitetura, dados, escala, trade-offs, reviravolta), o que faltou, como chegar ao 10 e uma solução de referência. Tudo fica no `revisao.md` da tentativa, e a nota vai para [progresso/notas.md](progresso/notas.md), onde dá para ver a evolução.
 7. `/salvar` → tudo vai para o repositório com commit.
+
+## Tudo visual
+
+- **Painel:** abra o `painel.html` no navegador para ver a escada, o radar de habilidades, a evolução das notas e onde ganho e perco pontos. Ele é atualizado a cada `/salvar` e `/progresso` (ou rode `python3 scripts/painel.py`).
+- **Conceitos:** cada nota em `conceitos/` começa por diagramas (fluxo, passo a passo, antes e depois), que aparecem renderizados aqui no GitHub.
+- **Soluções de referência:** sempre com diagrama da arquitetura e do fluxo principal.
+- **Editar no Excalidraw:** qualquer diagrama Mermaid daqui pode ser colado no Excalidraw (menu de ferramentas → "Mermaid para Excalidraw") para continuar desenhando em cima.
 
 ## Organização
 

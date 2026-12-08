@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Painel de estudos</title>
+<style>
+:root { --bg:#f6f5f1; --card:#fff; --tx:#1d1d1f; --mut:#6b6b70; --ln:#e3e1da; --ac:#4f46e5; --ok:#15803d; --md:#b45309; --bad:#b91c1c; }
+@media (prefers-color-scheme: dark) { :root { --bg:#141416; --card:#1e1e22; --tx:#ececf0; --mut:#9a9aa3; --ln:#2e2e35; --ac:#818cf8; --ok:#4ade80; --md:#fbbf24; --bad:#f87171; } }
+* { box-sizing:border-box; }
+body { margin:0; font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif; background:var(--bg); color:var(--tx); }
+main { max-width:1100px; margin:auto; padding:28px 20px 60px; }
+h1 { font-size:26px; margin:0 0 4px; } h2 { font-size:15px; margin:0 0 14px; color:var(--mut); font-weight:600; text-transform:uppercase; letter-spacing:.04em; }
+.sub { color:var(--mut); margin:0 0 24px; }
+.kpis { display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:12px; margin-bottom:16px; }
+.kpi, .card { background:var(--card); border:1px solid var(--ln); border-radius:14px; padding:16px 18px; }
+.kpi b { display:block; font-size:28px; font-variant-numeric:tabular-nums; } .kpi span { color:var(--mut); font-size:13px; }
+.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(340px,1fr)); gap:16px; margin-bottom:16px; }
+.escada { list-style:none; margin:0; padding:0; display:flex; flex-direction:column-reverse; gap:6px; }
+.degrau { display:flex; align-items:center; gap:10px; padding:4px 10px; font-size:14px; border-radius:9px; border:1px solid var(--ln); color:var(--mut); }
+.degrau.feito { color:var(--tx); border-color:color-mix(in srgb,var(--ok) 40%,var(--ln)); }
+.degrau.atual { color:var(--tx); border-color:var(--ac); box-shadow:0 0 0 2px color-mix(in srgb,var(--ac) 25%,transparent); font-weight:600; }
+.num { font-variant-numeric:tabular-nums; width:22px; color:var(--mut); } .nome { flex:1; }
+svg { width:100%; height:auto; } .grade { fill:none; stroke:var(--ln); } .meta { stroke:var(--ok); stroke-dasharray:4 4; }
+.area { fill:color-mix(in srgb,var(--ac) 22%,transparent); stroke:var(--ac); stroke-width:2; }
+.ponto { fill:var(--ac); } .ponto.ok { fill:var(--ok); } .ponto.ruim { fill:var(--bad); }
+.traco { fill:none; stroke:var(--ac); stroke-width:2.5; }
+.rotulo { fill:var(--mut); font-size:11px; } .valor { fill:var(--tx); font-size:12px; font-weight:600; }
+.barra { display:grid; grid-template-columns:96px 1fr 44px; align-items:center; gap:10px; margin:8px 0; font-size:14px; }
+.barra b { text-align:right; font-variant-numeric:tabular-nums; }
+.trilho { height:10px; background:var(--ln); border-radius:99px; overflow:hidden; }
+.cheio { height:100%; border-radius:99px; } .cheio.ok { background:var(--ok); } .cheio.medio { background:var(--md); } .cheio.ruim { background:var(--bad); }
+.chip { display:inline-block; padding:4px 10px; margin:0 6px 6px 0; border-radius:99px; border:1px solid var(--ln); font-size:13px; }
+.vazio { color:var(--mut); font-style:italic; }
+
+.coluna { display:flex; flex-direction:column; gap:16px; }
+.prox { border-left:3px solid var(--ac); }
+</style></head><body><main>
+<h1>Painel de estudos</h1>
+<p class="sub">System design + produto · etapa atual: — (diagnóstico pendente)</p>
+<section class="kpis">
+  <div class="kpi"><b>0/19</b><span>degraus concluídos</span></div>
+  <div class="kpi"><b>—</b><span>nota média</span></div>
+  <div class="kpi"><b>—</b><span>última nota</span></div>
+  <div class="kpi"><b>0</b><span>conceitos aprendidos</span></div>
+  <div class="kpi"><b>0</b><span>sessões</span></div>
+</section>
+<div class="card prox" style="margin-bottom:16px"><h2>Próxima ação</h2>Rodar `/estudar` para fazer o diagnóstico e começar a trilha.</div>
+<section class="grid">
+  <div class="card"><h2>A escada</h2><ol class="escada"><li class='degrau '><span class='num'>01</span><span class='nome'>Encurtador de links (tipo Bitly)</span><span class='st'>·</span></li><li class='degrau '><span class='num'>02</span><span class='nome'>Pastebin com expiração</span><span class='st'>·</span></li><li class='degrau '><span class='num'>03</span><span class='nome'>Rate limiter de API</span><span class='st'>·</span></li><li class='degrau '><span class='num'>04</span><span class='nome'>Contador de views e likes</span><span class='st'>·</span></li><li class='degrau '><span class='num'>05</span><span class='nome'>Sistema de notificações (push, e-mail, SMS)</span><span class='st'>·</span></li><li class='degrau '><span class='num'>06</span><span class='nome'>Autocomplete e busca</span><span class='st'>·</span></li><li class='degrau '><span class='num'>07</span><span class='nome'>Feed de rede social (tipo Twitter/Instagram)</span><span class='st'>·</span></li><li class='degrau '><span class='num'>08</span><span class='nome'>Armazenamento e compartilhamento de arquivos (tipo Dropbox/Drive)</span><span class='st'>·</span></li><li class='degrau '><span class='num'>09</span><span class='nome'>Web crawler</span><span class='st'>·</span></li><li class='degrau '><span class='num'>10</span><span class='nome'>Chat em tempo real (tipo WhatsApp)</span><span class='st'>·</span></li><li class='degrau '><span class='num'>11</span><span class='nome'>Busca de lugares próximos (tipo Google Maps / Yelp)</span><span class='st'>·</span></li><li class='degrau '><span class='num'>12</span><span class='nome'>Corridas e entregas (tipo Uber / iFood)</span><span class='st'>·</span></li><li class='degrau '><span class='num'>13</span><span class='nome'>Streaming de vídeo (tipo YouTube/Netflix)</span><span class='st'>·</span></li><li class='degrau '><span class='num'>14</span><span class='nome'>Venda de ingressos com pico (tipo Ticketmaster)</span><span class='st'>·</span></li><li class='degrau '><span class='num'>15</span><span class='nome'>Pagamentos (tipo Pix/Stripe)</span><span class='st'>·</span></li><li class='degrau '><span class='num'>16</span><span class='nome'>Feature flags e testes A/B</span><span class='st'>·</span></li><li class='degrau '><span class='num'>17</span><span class='nome'>Assistente de suporte com IA (RAG)</span><span class='st'>·</span></li><li class='degrau '><span class='num'>18</span><span class='nome'>Edição colaborativa (tipo Google Docs/Figma)</span><span class='st'>·</span></li><li class='degrau '><span class='num'>19</span><span class='nome'>Chefe final: o seu produto</span><span class='st'>·</span></li></ol></div>
+  <div class="coluna">
+    <div class="card"><h2>Mapa de habilidades</h2><svg viewBox='-70 0 600 400' class='radar' role='img' aria-label='Mapa de habilidades'><polygon points='230.0,172.0 244.0,175.8 254.2,186.0 258.0,200.0 254.2,214.0 244.0,224.2 230.0,228.0 216.0,224.2 205.8,214.0 202.0,200.0 205.8,186.0 216.0,175.8' class='grade'/><polygon points='230.0,144.0 258.0,151.5 278.5,172.0 286.0,200.0 278.5,228.0 258.0,248.5 230.0,256.0 202.0,248.5 181.5,228.0 174.0,200.0 181.5,172.0 202.0,151.5' class='grade'/><polygon points='230.0,116.0 272.0,127.3 302.7,158.0 314.0,200.0 302.7,242.0 272.0,272.7 230.0,284.0 188.0,272.7 157.3,242.0 146.0,200.0 157.3,158.0 188.0,127.3' class='grade'/><polygon points='230.0,88.0 286.0,103.0 327.0,144.0 342.0,200.0 327.0,256.0 286.0,297.0 230.0,312.0 174.0,297.0 133.0,256.0 118.0,200.0 133.0,144.0 174.0,103.0' class='grade'/><polygon points='230.0,60.0 300.0,78.8 351.2,130.0 370.0,200.0 351.2,270.0 300.0,321.2 230.0,340.0 160.0,321.2 108.8,270.0 90.0,200.0 108.8,130.0 160.0,78.8' class='grade'/><line x1='230' y1='200' x2='230.0' y2='60.0' class='grade'/><text x='230.0' y='46.0' text-anchor='middle' class='rotulo'>Fundamentos</text><line x1='230' y1='200' x2='300.0' y2='78.8' class='grade'/><text x='309.0' y='67.2' text-anchor='start' class='rotulo'>APIs e comunicação</text><line x1='230' y1='200' x2='351.2' y2='130.0' class='grade'/><text x='366.8' y='125.0' text-anchor='start' class='rotulo'>Bancos de dados</text><line x1='230' y1='200' x2='370.0' y2='200.0' class='grade'/><text x='388.0' y='204.0' text-anchor='start' class='rotulo'>Cache e CDN</text><line x1='230' y1='200' x2='351.2' y2='270.0' class='grade'/><text x='366.8' y='283.0' text-anchor='start' class='rotulo'>Mensageria</text><line x1='230' y1='200' x2='300.0' y2='321.2' class='grade'/><text x='309.0' y='340.8' text-anchor='start' class='rotulo'>Escala e confiabilidade</text><line x1='230' y1='200' x2='230.0' y2='340.0' class='grade'/><text x='230.0' y='362.0' text-anchor='middle' class='rotulo'>Consistência/distrib.</text><line x1='230' y1='200' x2='160.0' y2='321.2' class='grade'/><text x='151.0' y='340.8' text-anchor='end' class='rotulo'>Segurança</text><line x1='230' y1='200' x2='108.8' y2='270.0' class='grade'/><text x='93.2' y='283.0' text-anchor='end' class='rotulo'>Infra e deploy</text><line x1='230' y1='200' x2='90.0' y2='200.0' class='grade'/><text x='72.0' y='204.0' text-anchor='end' class='rotulo'>Patterns de arquitetura</text><line x1='230' y1='200' x2='108.8' y2='130.0' class='grade'/><text x='93.2' y='125.0' text-anchor='end' class='rotulo'>IA aplicada</text><line x1='230' y1='200' x2='160.0' y2='78.8' class='grade'/><text x='151.0' y='67.2' text-anchor='end' class='rotulo'>Produto</text><polygon points='230.0,200.0 230.0,200.0 230.0,200.0 230.0,200.0 230.0,200.0 230.0,200.0 230.0,200.0 230.0,200.0 230.0,200.0 230.0,200.0 230.0,200.0 230.0,200.0' class='area'/><circle cx='230.0' cy='200.0' r='3.5' class='ponto'/><circle cx='230.0' cy='200.0' r='3.5' class='ponto'/><circle cx='230.0' cy='200.0' r='3.5' class='ponto'/><circle cx='230.0' cy='200.0' r='3.5' class='ponto'/><circle cx='230.0' cy='200.0' r='3.5' class='ponto'/><circle cx='230.0' cy='200.0' r='3.5' class='ponto'/><circle cx='230.0' cy='200.0' r='3.5' class='ponto'/><circle cx='230.0' cy='200.0' r='3.5' class='ponto'/><circle cx='230.0' cy='200.0' r='3.5' class='ponto'/><circle cx='230.0' cy='200.0' r='3.5' class='ponto'/><circle cx='230.0' cy='200.0' r='3.5' class='ponto'/><circle cx='230.0' cy='200.0' r='3.5' class='ponto'/></svg></div>
+    <div class="card"><h2>Onde ganho e perco pontos</h2><p class='vazio'>Aparece depois do primeiro desafio avaliado.</p></div>
+  </div>
+</section>
+<div class="card" style="margin-bottom:16px"><h2>Evolução das notas</h2><p class='vazio'>O gráfico aparece depois do primeiro desafio avaliado.</p></div>
+<div class="card"><h2>Conceitos</h2><p class='vazio'>Os conceitos aprendidos aparecem aqui.</p></div>
+</main></body></html>
