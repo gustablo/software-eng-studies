@@ -8,7 +8,7 @@ Transações, ledger de dupla entrada, reconciliação, idempotência forte, teo
 
 ## Reusa de etapas anteriores
 
-Filas, retries, observabilidade, microsserviços.
+Filas, retries, observabilidade, microsserviços, transações e níveis de isolamento do treino D3.
 
 ## Foco de produto
 

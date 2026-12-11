@@ -8,7 +8,7 @@ Geohash e quadtree, índices geoespaciais, sistemas read-heavy, read replicas, t
 
 ## Reusa de etapas anteriores
 
-Cache, busca, sharding.
+Cache, busca, sharding, índices e EXPLAIN do treino D2.
 
 ## Foco de produto
 

@@ -39,6 +39,10 @@ Dicas de nível 3 usadas: (critérios afetados)
 flowchart LR
 ```
 
+```mermaid
+erDiagram
+```
+
 **Decisões principais e trade-offs:**
 
 **Onde a minha solução era uma alternativa válida:**

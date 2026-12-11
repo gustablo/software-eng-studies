@@ -5,7 +5,7 @@ argument-hint: número da etapa
 
 O usuário quer refazer a etapa $ARGUMENTS. Use a skill mentor-engenharia e siga o CLAUDE.md.
 
-1. Encontre a pasta da etapa (`trilha/$ARGUMENTS-*`) ou da missão (`senior/$ARGUMENTS-*`, ex.: M3). Se não der para saber qual, pergunte.
+1. Encontre a pasta da etapa (`trilha/$ARGUMENTS-*`) da missão (`senior/$ARGUMENTS-*`, ex.: M3) ou do treino de dados (`dados/$ARGUMENTS-*`, ex.: D2). Se não der para saber qual, pergunte.
 2. Leia as tentativas anteriores dela, mas não mostre as soluções antigas ao usuário.
 3. Crie a próxima `tentativa-XX`, sem tocar nas anteriores.
 4. Conduza a etapa inteira de novo, com um briefing em contexto diferente do anterior e uma reviravolta diferente.

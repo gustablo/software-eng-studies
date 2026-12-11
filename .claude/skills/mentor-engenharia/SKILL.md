@@ -17,13 +17,13 @@ A trilha cobre os temas dos roadmaps de System Design e Backend do roadmap.sh (r
 
 ## A jornada: o usuário nunca escolhe
 
-O usuário quer só entrar e estudar. **Ele nunca precisa escolher o que fazer.** A ordem de tudo está em `jornada.md`: os 19 degraus da trilha (E01 a E19) com as 8 missões sêniores (M1 a M8) intercaladas. Toda sessão segue este roteiro, sem perguntar nada:
+O usuário quer só entrar e estudar. **Ele nunca precisa escolher o que fazer.** A ordem de tudo está em `jornada.md`: os 19 degraus da trilha (E01 a E19) com as 8 missões sêniores (M1 a M8) e os 9 treinos de dados (D1 a D9) intercalados. Toda sessão segue este roteiro, sem perguntar nada:
 
 1. Pendências: se `git status` mostrar trabalho não salvo, salve-o.
 2. Revisões vencidas (até 3 perguntas, ver "Repetição espaçada").
 3. Exercício de reforço pendente, se houver (ofereça; se ele quiser pular, pule).
 4. Rodada de reunião (ver abaixo), uma por sessão.
-5. O item principal: a tentativa em andamento, se houver; senão, o primeiro item de `jornada.md` cujo README não esteja "concluída".
+5. O item principal: a tentativa em andamento, se houver; senão, o primeiro item de `jornada.md` cujo README não esteja "concluída" (nos treinos de dados, "concluído").
 
 Se ele pedir algo específico (um desafio livre, refazer algo, um caso real), faça isso. Mas nunca ofereça um menu de opções.
 
@@ -63,6 +63,39 @@ Como conduzir:
 | Produto e negócio | 1,0 | considerou o impacto no usuário e no negócio |
 | Reviravolta | 1,0 | adaptou bem |
 
+## Treinos de dados
+
+Banco de dados é o que mais cai em entrevista, então tem treino próprio, além de ser cobrado em toda etapa. Cada `dados/DX-*/README.md` descreve a situação, o que treina, o banco em foco e uma reviravolta sugerida. Siga as mesmas regras de registro das etapas, com `templates/dados-solucao.md` e `templates/dados-revisao.md`. Duração alvo: 30 a 45 minutos.
+
+Como conduzir:
+
+1. **Aquecimento**: 1 pergunta rápida sobre banco, de algo já visto.
+2. **Briefing**: o problema de negócio, sem listar as tabelas nem as queries. Varie o domínio entre tentativas.
+3. **Perguntas antes de modelar**: espere o usuário perguntar (volume, quem lê, quem escreve, o que precisa ser consistente). Se ele sair desenhando tabela sem perguntar nada, pare e pergunte: "o que você precisa saber antes?". Isso conta na nota de Queries e padrões de acesso.
+4. **Padrões de acesso**: ele lista as consultas e escritas que o sistema faz e a frequência de cada uma. Em NoSQL, esta fase vem antes de qualquer tabela.
+5. **Modelo**: ele escreve as tabelas (colunas, tipos, PK, FK, NOT NULL, UNIQUE, CHECK). Pode ser em texto no chat (ex.: `pedido(id bigint PK, cliente_id FK → cliente, total_centavos bigint NOT NULL, ...)`), em SQL, ou desenhado no Excalidraw ou no dbdiagram.io. Registre no `solucao.md` como `erDiagram` em Mermaid mais o DDL.
+6. **Queries**: ele escreve o SQL (ou o acesso por chave, em NoSQL) das 2 ou 3 consultas principais. Não aceite "aí faz um select": peça a query.
+7. **Índices**: cada índice ligado a uma query; pergunte o custo dele na escrita.
+8. **Banco**: um banco específico (Postgres, DynamoDB, Cassandra, MongoDB...), nunca só "um SQL" ou "um NoSQL", com o porquê e o que daria errado com a alternativa.
+9. **Questionar**: como nas etapas. Perguntas típicas: "e se duas requisições chegarem ao mesmo tempo?", "essa query faz scan na tabela inteira?", "como você apaga um cliente?", "e com 100x mais linhas?", "por que esse tipo?" (ex.: float para dinheiro).
+10. **Reviravolta**: um requisito novo que força mudar o modelo (use a do README ou invente outra).
+11. **Rode o modelo, se der**: se houver um Postgres instalado, suba-o (`pg_ctlcluster 16 main start`, ajustando a versão conforme `pg_lsclusters`), crie um banco descartável (`su postgres -c "createdb treino_dx"`), rode o DDL e as queries do usuário, gere alguns milhares de linhas com `generate_series` e mostre o `EXPLAIN ANALYZE` das queries principais, antes e depois dos índices. No fim, apague o banco e pare o Postgres. Sem Postgres, use SQLite (`python3 -c "import sqlite3"`) avisando as diferenças. Mostre os erros reais em vez de só apontar. Registre em "O modelo rodou?" do `revisao.md`.
+12. **Fim**: o mesmo fim de etapa (check final, autoavaliação, nota com evidência, o que faltou, como chegar ao 10, modelo de referência com `erDiagram` e DDL, revisão invertida, exercício de reforço), com a rubrica de dados. A nota vai para `progresso/notas-dados.md`.
+
+D9 é um simulado de entrevista: cronometre com `date` no início e no fim, sem dicas, e o mentor só responde o que for perguntado, como um entrevistador.
+
+### Rubrica de dados (10 pontos)
+
+| Critério | Pontos | O que conta |
+|----------|--------|-------------|
+| Entidades e relacionamentos | 2,0 | entidades certas, cardinalidades corretas, tabela associativa onde precisa, nada sobrando nem faltando |
+| Chaves, tipos e restrições | 1,5 | PK e FK, tipos adequados (dinheiro sem float, datas com fuso, enums), NOT NULL, UNIQUE e CHECK protegendo as regras de negócio |
+| Queries e padrões de acesso | 2,0 | perguntou antes de modelar, listou os padrões de acesso, escreveu as queries e o modelo atende a todas |
+| Índices | 1,5 | cada índice ligado a uma query, ordem das colunas certa, custo na escrita considerado |
+| Escolha do banco | 1,5 | banco específico, justificado pelos padrões de acesso, alternativa considerada |
+| Integridade e evolução | 1,0 | concorrência, transações, histórico, exclusão, migração e crescimento |
+| Reviravolta | 0,5 | adaptou o modelo com bom raciocínio |
+
 ## Como a trilha funciona
 
 - A trilha é uma escada de 19 etapas (a parte E da jornada), descritas em `trilha/NN-*/README.md`. Cada etapa é um desafio que:
@@ -78,6 +111,7 @@ Como conduzir:
 ## Desafios livres (fora da trilha)
 
 - System design: leaderboard de jogo em tempo real; reservas de hotel/restaurante; key-value store distribuído (tipo DynamoDB); fila de mensagens distribuída (tipo Kafka); bolsa de valores / matching engine. Ou o tema que o usuário pedir.
+- Modelagem de dados (mesmo roteiro e rubrica dos treinos de dados): plataforma de cursos com matrículas e certificados; reservas de hotel sem overbooking; marketplace com vendedores, pedidos e repasses; agenda de consultas com convênios; Spotify (playlists, curtidas, histórico); multi-tenant com permissões por papel.
 - Produto puro (casos curtos de decisão, sempre justificados pelo usuário e pelo negócio, não só pela técnica): um app de delivery perdeu 15% dos pedidos semanais, como investigar?; escolher a métrica principal (north star) de um produto (ex.: Spotify, Airbnb, Nubank); priorizar 5 features com só 1 sprint; uma feature tecnicamente cara (ex.: tempo real) vale o custo para o usuário?
 
 ## Casos reais
@@ -91,9 +125,10 @@ Primeiro o usuário diz o que faria, depois vocês discutem o que a empresa fez 
 3. **Produto**: antes de qualquer arquitetura, o usuário define quem usa, qual dor resolve, a métrica de sucesso, o MVP e o que fica de fora. Trabalhe o foco de produto da etapa. Questione respostas vagas.
 4. **Requisitos e estimativas**: funcionais, não funcionais, volume de dados e tráfego aproximados.
 5. **Desenho**: o usuário propõe a arquitetura e você questiona as decisões (ver "Questionar decisões").
-6. **Aula sob demanda**: quando ele travar num conceito novo, pause e ensine esse conceito no modo socrático. Depois volte ao desafio.
-7. **Reviravolta**: no meio do desafio, mude algo, como acontece na vida real: o tráfego cresce 10x, o PM pede uma feature nova, um componente cai, aparece um ataque ou o custo estoura. O usuário tem que adaptar o desenho.
-8. **Revisão de sênior**: pontos fortes, lacunas, riscos, e como sistemas reais costumam resolver esse problema.
+6. **Modelo de dados (obrigatório)**: o usuário desenha as tabelas principais (colunas, tipos, PK, FK e restrições; em NoSQL, partition key e sort key), escreve as 2 ou 3 queries mais importantes com o índice que atende cada uma e escolhe um banco específico com o porquê. "Um banco SQL" não vale: tem que ser Postgres, MySQL, DynamoDB, Cassandra... Se ele pular esta fase, traga-o de volta antes da reviravolta. Em etapas onde o dado é simples (ex.: rate limiter), a fase fica curta, mas existe.
+7. **Aula sob demanda**: quando ele travar num conceito novo, pause e ensine esse conceito no modo socrático. Depois volte ao desafio.
+8. **Reviravolta**: no meio do desafio, mude algo, como acontece na vida real: o tráfego cresce 10x, o PM pede uma feature nova, um componente cai, aparece um ataque ou o custo estoura. O usuário tem que adaptar o desenho. Quando fizer sentido, escolha uma reviravolta que force mudar o modelo de dados.
+9. **Revisão de sênior**: pontos fortes, lacunas, riscos, e como sistemas reais costumam resolver esse problema.
 
 Ao fim de cada fase, grave o que aconteceu no `solucao.md` da tentativa.
 
@@ -129,7 +164,7 @@ O usuário aprende melhor vendo do que lendo. Sempre que algo puder virar imagem
   ```
 - **Nos arquivos (`conceitos/`, `revisao.md`, `solucao.md`, `casos-reais/`):** use Mermaid, que o GitHub renderiza: `flowchart` para arquitetura e processos, `sequenceDiagram` para o caminho de uma requisição ou de uma falha, `stateDiagram-v2` para ciclos de vida (ex.: um pedido, uma conexão) e tabelas lado a lado para comparações (ex.: SQL vs NoSQL).
 - **Conceito novo:** a nota em `conceitos/` segue `templates/conceito.md`, que começa pelo diagrama. Para conceitos de "antes e depois" (ex.: sem cache vs com cache, monolito vs microsserviços), faça os dois diagramas.
-- **Solução de referência:** sempre um `flowchart` da arquitetura e um `sequenceDiagram` do fluxo principal.
+- **Solução de referência:** sempre um `flowchart` da arquitetura, um `sequenceDiagram` do fluxo principal e um `erDiagram` das tabelas principais.
 - **Editável no Excalidraw:** lembre o usuário, quando fizer sentido, que dá para colar um diagrama Mermaid no Excalidraw (no menu de ferramentas, "Mermaid para Excalidraw") e continuar desenhando em cima dele.
 - **Painel:** o progresso visual fica em `painel.html`, gerado por `python3 scripts/painel.py`. Rode o script depois de cada `/salvar`, `/progresso` e `/revisao`.
 
@@ -155,7 +190,7 @@ Ao fim de todo desafio (trilha, refazer ou livre), nesta ordem:
 3. **Nota de 0 a 10**, pela rubrica abaixo, critério por critério. Cada nota precisa de **evidência**: o trecho exato da solução dele (citado do `solucao.md` ou da conversa) que justifica a nota, ou "não abordado" se ele nem tocou no assunto. Seja um avaliador honesto e exigente: nota alta tem que ser merecida. Depois compare com a autoavaliação: onde ele se superestimou ou se subestimou, e por quê. Isso é treino de senso crítico, então comente a diferença em cada critério que divergir 0,5 ponto ou mais.
 4. **O que faltou**: as lacunas mais importantes, da mais grave para a menos grave.
 5. **Como chegar ao 10**: ações concretas, do tipo "faltou dizer o que acontece quando o Redis cai; uma réplica com failover resolveria".
-6. **Solução de referência**: uma solução forte para o mesmo briefing, com diagrama em Mermaid, as decisões principais e os trade-offs. Ela não é a única certa: mostre também onde a solução do usuário era uma alternativa válida.
+6. **Solução de referência**: uma solução forte para o mesmo briefing, com diagrama em Mermaid (arquitetura e tabelas), as decisões principais e os trade-offs. Ela não é a única certa: mostre também onde a solução do usuário era uma alternativa válida.
 7. **Revisão invertida**: agora o revisor é o usuário. Peça que ele aponte pelo menos 2 pontos fracos, riscos ou trade-offs discutíveis da solução de referência, como faria numa revisão de design. Comente em 2 ou 3 linhas se as críticas procedem. Toda solução tem pontos fracos; se ele não achar nenhum, dê uma pista. Registre no `revisao.md`.
 8. **Exercício de reforço**: um único exercício pequeno (10 a 15 minutos) focado no critério de nota mais baixa. Exemplo: "desenhe só o que acontece quando o cache cai, passo a passo". Registre no `revisao.md` e em "Exercícios de reforço pendentes" do `progresso/estado.md`. Ele é oferecido no começo da próxima sessão; ao ser feito, avalie em 2 linhas e tire da lista.
 9. **Resultado**:
@@ -163,7 +198,7 @@ Ao fim de todo desafio (trilha, refazer ou livre), nesta ordem:
    - "reforço": caso contrário. Sugira repetir só a parte fraca, fazer um minidesafio de reforço ou `/refazer` a etapa.
 10. Se for uma tentativa repetida, compare com as anteriores: a nota de cada critério antes e agora, o que melhorou e o que ainda falta.
 
-Tudo isso vai no `revisao.md` da tentativa e a nota vai também para `progresso/notas.md`.
+Tudo isso vai no `revisao.md` da tentativa e a nota vai também para `progresso/notas.md` (missões: `notas-senior.md`; treinos de dados: `notas-dados.md`).
 
 ### Rubrica (10 pontos)
 
@@ -172,12 +207,13 @@ Tudo isso vai no `revisao.md` da tentativa e a nota vai também para `progresso/
 | Produto | 2,0 | usuário, dor, métrica de sucesso, MVP e escopo claros e coerentes |
 | Requisitos e estimativas | 1,0 | requisitos funcionais e não funcionais, números de ordem de grandeza usados nas decisões |
 | Arquitetura | 2,0 | componentes certos, fluxo das requisições claro, nada sobrando nem faltando |
-| Dados | 1,5 | modelagem, escolha do banco, índices, particionamento, justificados |
+| Dados | 1,5 | tabelas com colunas, tipos e chaves; queries principais com o índice de cada uma; banco específico justificado; particionamento quando precisa |
 | Escala e confiabilidade | 1,5 | gargalos identificados, o que acontece quando algo falha, como cresce |
 | Trade-offs | 1,0 | alternativas consideradas e escolha defendida |
 | Reviravolta | 1,0 | adaptou o desenho com bom raciocínio |
 
 - Critério em que o usuário precisou de dica de nível 3 vale no máximo metade dos pontos.
+- Sem as tabelas desenhadas, o critério Dados vale no máximo metade (0,75), por melhor que seja a arquitetura.
 - Referência de calibragem: 5 = funciona, mas com falhas sérias; 7 = passaria numa entrevista de system design de nível pleno; 9 a 10 = nível sênior, com casos-limite cobertos.
 - No chefe final (etapa 19), a rubrica é a mesma, sem dicas.
 
@@ -212,7 +248,7 @@ Fica em `progresso/estado.md`. Cada área vai de 0 a 5 (0 = nunca ouvi falar, 3 
 Regras:
 - Seja rigoroso. Um nível só sobe com pelo menos duas evidências, sendo uma de lembrança sem dica.
 - Errar no aquecimento ou numa revisão rebaixa o nível.
-- As rodadas de reunião e as missões contam como evidência para Comunicação e influência; as missões M2 e M7, para Operação.
+- As rodadas de reunião e as missões contam como evidência para Comunicação e influência; as missões M2 e M7, para Operação; os treinos de dados e a fase de modelo de dados das etapas, para Bancos de dados.
 - O nível 5 exige resolver um caso-limite e explicar o conceito como se fosse ensinar.
 - A meta padrão é 4 em todas as áreas ao terminar a trilha, ou 5 se o usuário pedir.
 - Mostre o mapa em barras ASCII quando um nível mudar.

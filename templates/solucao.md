@@ -41,6 +41,31 @@ flowchart LR
 | Decisão | Por quê | Trade-off |
 |---------|---------|-----------|
 
+## Modelo de dados
+
+> Fase obrigatória: sem as tabelas desenhadas, o critério "Dados" vale no máximo metade.
+
+### Tabelas
+
+```mermaid
+erDiagram
+  USUARIO ||--o{ LINK : cria
+```
+
+(colunas, tipos, PK, FK e restrições; em NoSQL: partition key, sort key e índices secundários)
+
+### Queries principais e padrão de acesso
+
+| Query | Frequência | Índice que atende |
+|-------|------------|-------------------|
+
+### Banco escolhido
+
+- **Banco (específico: Postgres, DynamoDB, Cassandra...):**
+- **Por quê:**
+- **O que daria errado com a alternativa:**
+- **Como cresce (réplicas, particionamento, shard key):**
+
 ## Decisões questionadas
 
 | Pergunta do mentor | Minha defesa | Mantive ou mudei? |
