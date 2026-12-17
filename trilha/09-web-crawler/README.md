@@ -4,7 +4,7 @@
 
 ## Conceitos novos
 
-Distribuição de trabalho, escala horizontal, containers e autoscaling, serverless, twelve-factor app, deduplicação em escala, scheduler.
+Distribuição de trabalho, escala horizontal, containers, elasticidade vs escalabilidade (crescer **e encolher** com a demanda, pagando só pelo pico enquanto ele dura), autoscaling (por CPU, por tamanho de fila ou agendado), cold start, serverless, twelve-factor app, deduplicação em escala, scheduler.
 
 ## Reusa de etapas anteriores
 
@@ -16,7 +16,7 @@ Atualidade (freshness) vs custo de infra.
 
 ## Tópicos do roadmap.sh
 
-Horizontal scaling, Containers, Serverless, Twelve-factor apps, Scheduler agent supervisor, Queue-based load leveling
+Horizontal scaling, Elasticity, Autoscaling, Containers, Serverless, Twelve-factor apps, Scheduler agent supervisor, Queue-based load leveling
 
 ## Leitura
 

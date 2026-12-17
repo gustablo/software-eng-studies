@@ -8,9 +8,17 @@
 
 Um pequeno estúdio de pilates quer parar de anotar agendamentos no caderno. Você vai construir uma API simples de agendamentos (criar, listar, remarcar e cancelar) e usá-la pelo terminal com `curl` e pelo DevTools do navegador.
 
+A oficina termina com a pergunta mais clássica de entrevista júnior: **"o que acontece quando você digita google.com no navegador e aperta Enter?"**. Você responde em voz alta, passo a passo, e depois confere cada passo com as ferramentas:
+
+```
+cache do navegador e do SO ─▶ DNS (dig google.com) ─▶ TCP 3-way handshake (SYN, SYN-ACK, ACK)
+ ─▶ TLS handshake e certificado (curl -v, o cadeado do navegador) ─▶ HTTP GET ─▶ servidor
+ ─▶ resposta (status, headers, HTML) ─▶ navegador monta a página e busca CSS, JS e imagens
+```
+
 ## Conceitos novos
 
-O caminho de uma requisição na prática (DNS, TCP, TLS, HTTP), métodos HTTP e quais são idempotentes, status codes (2xx, 4xx, 5xx) e quando usar cada um, headers, JSON, design de recursos REST, validação de entrada, paginação e filtros, cookies, CORS, ferramentas (`curl`, DevTools, logs do servidor).
+Arquitetura cliente-servidor, o caminho de uma requisição na prática (DNS e resolução de nomes, TCP e o 3-way handshake, TCP vs UDP e quando cada um serve, TLS: handshake, certificados digitais e autoridades certificadoras, HTTP), métodos HTTP e quais são idempotentes, status codes (2xx, 4xx, 5xx) e quando usar cada um, headers, JSON, design de recursos REST, validação de entrada, paginação e filtros, cookies, CORS, ferramentas (`curl`, DevTools, logs do servidor).
 
 ## Reusa
 
@@ -18,17 +26,17 @@ O caminho de uma requisição na prática (DNS, TCP, TLS, HTTP), métodos HTTP e
 
 ## Entregável
 
-Uma API funcionando com 4 ou 5 endpoints, um arquivo com exemplos de `curl` e uma explicação, nas suas palavras, do que acontece entre o Enter no `curl` e a resposta.
+Uma API funcionando com 4 ou 5 endpoints, um arquivo com exemplos de `curl` e a resposta, nas suas palavras, de "o que acontece quando você digita google.com e aperta Enter", com a saída de `dig` e de `curl -v` mostrando cada passo.
 
 ## Tópicos do roadmap.sh
 
-How does the internet work, What is HTTP, DNS, Browsers and how they work, REST, JSON APIs, HTTP status codes, CORS, Learn about APIs
+How does the internet work, What is HTTP, DNS, TCP/UDP, HTTPS, TLS/SSL, Browsers and how they work, REST, JSON APIs, HTTP status codes, CORS, Learn about APIs
 
 ## Leitura
 
 - **Essencial:** *High Performance Browser Networking* (Ilya Grigorik), capítulos de TCP, TLS e HTTP/1.1–2. Grátis em hpbn.co.
 - **Essencial:** Guia de HTTP da MDN (developer.mozilla.org/pt-BR/docs/Web/HTTP), grátis e em português.
-- **Aprofundar:** *Redes de Computadores e a Internet* (Kurose e Ross), capítulo 2 (camada de aplicação).
+- **Aprofundar:** *Redes de Computadores e a Internet* (Kurose e Ross), capítulos 2 e 3 (camada de aplicação, e camada de transporte: TCP, UDP e o handshake).
 - **Aprofundar:** *The Design of Web APIs* (Arnaud Lauret), para desenhar recursos e contratos.
 
 ## Tentativas

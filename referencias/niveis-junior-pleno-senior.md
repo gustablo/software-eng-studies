@@ -2,7 +2,7 @@
 
 > Pesquisa feita em 2026-12-17, a partir do vídeo "O que as empresas estão cobrando nas entrevistas pra programador!" (Renato Augusto) e dos roadmaps do roadmap.sh (Backend, System Design, Software Design and Architecture e Software Architect).
 >
-> **Atenção:** não consegui abrir a transcrição do vídeo, só o título. Esta página cobre o tema do vídeo a partir de outras fontes. Quando você colar a transcrição (no YouTube: "...mais" → "Mostrar transcrição"), o mentor confere item por item e completa o que faltar aqui e na jornada.
+> A transcrição do vídeo foi conferida item por item: tudo o que ele cobra está na seção "O que o vídeo cobra, nível por nível" e tem lugar na jornada.
 
 ## A ideia central
 
@@ -16,6 +16,37 @@ sênior  ──▶ um problema ambíguo, um sistema ou um projeto, levando o tim
 
 Tudo o que as entrevistas cobram é uma forma de testar isso.
 
+## O que o vídeo cobra, nível por nível
+
+O recado do vídeo: as empresas voltaram a cobrar **fundamentos**. Não basta saber usar o framework; é preciso explicar o que acontece por baixo. E cada nível herda tudo o que o anterior cobra, com mais profundidade.
+
+### Júnior: três perguntas clássicas
+
+| Tema | A pergunta que cai | O que precisa saber | Onde a jornada treina |
+|------|--------------------|---------------------|-----------------------|
+| Redes e HTTP | "O que acontece quando você digita google.com e aperta Enter?" | Arquitetura cliente-servidor, DNS e resolução de nomes, TCP e o 3-way handshake, TCP vs UDP, TLS e certificados digitais, métodos HTTP, headers, status codes | O1 (é o entregável), E01 |
+| Processador e concorrência | Dois cenários. **1.** Um comparador de preços chama 3 APIs de 2 s cada: 6 s em sequência; como cair para 2 s? **2.** Converter um vídeo para 480p, 720p e 1080p num servidor de 1 núcleo: o mesmo truque ajuda? | Como o processador funciona, processos e threads, troca de contexto, concorrência vs paralelismo, síncrono vs assíncrono, bloqueante vs não bloqueante, CPU bound vs I/O bound. No 1, é I/O bound: async resolve. No 2, é CPU bound: async não ajuda, só paralelismo com mais núcleos | O7 (mede os dois cenários) |
+| Banco e transações | Quatro situações, uma por letra do ACID: a compra que grava em várias tabelas e falha no meio (**A**tomicidade); o estoque que não pode ficar negativo (**C**onsistência); duas pessoas comprando o último ingresso (**I**solamento); a compra confirmada que precisa sobreviver a uma queda de energia (**D**urabilidade) | Transações, ACID, commit, rollback e autocommit, níveis de isolamento | D3 (a tabela das 4 perguntas), E14 |
+
+### Pleno: tudo do júnior, mais fundo, e escala
+
+| Tema | A pergunta que cai | O que precisa saber | Onde a jornada treina |
+|------|--------------------|---------------------|-----------------------|
+| Escalabilidade | "Como você escala esse sistema?" | Escala vertical vs horizontal, load balancer de camada 4 vs 7 e os algoritmos de balanceamento | E03, E04 |
+| A pegadinha | "Um e-commerce recebe 50 vezes mais acessos, mas só na Black Friday. Como você resolve?" | Responder "escala horizontal" não basta: escalar de vez para o pico é pagar o ano inteiro por um dia. O certo é **elasticidade**: autoscaling que cresce no pico e encolhe depois (de preferência agendado antes do evento, porque subir máquina leva tempo) | E09, E14, C2 |
+
+### Sênior: sistemas e arquitetura
+
+| Tema | A pergunta que cai | Onde a jornada treina |
+|------|--------------------|-----------------------|
+| System design | "Desenhe um YouTube / um Google Drive / um Ticketmaster / um encurtador de URL" | E13, E08, E14, E01 (e todas as outras etapas) |
+| Transações distribuídas | "Pedido, pagamento e estoque estão em serviços diferentes. Como garantir que tudo ou nada aconteça?" (não existe `ROLLBACK` entre serviços) | E15: saga, orquestração vs coreografia, compensação; C3 |
+| Migração de monolito | "Como você quebraria um monolito em microsserviços sem parar o negócio?" | E12 e M6: strangler fig, bounded contexts do DDD, anti-corruption layer. O vídeo lembra que a IA facilita a migração para quem sabe o que está fazendo: ela acelera o mapeamento e a extração, mas o corte certo continua sendo julgamento |
+
+Livro que o vídeo recomenda: *Migrando Sistemas Monolíticos para Microsserviços* (Sam Newman; o original é *Monolith to Microservices*), leitura essencial da M6.
+
+O mentor usa essas perguntas nos aquecimentos, nas revisões e, obrigatoriamente, nas entrevistas C1, C2 e C3.
+
 ## O que se espera em cada nível
 
 | Dimensão | Júnior | Pleno | Sênior |
@@ -23,7 +54,7 @@ Tudo o que as entrevistas cobram é uma forma de testar isso.
 | **Escopo** | Tarefa definida por outra pessoa | Feature de ponta a ponta | Sistema ou projeto; ajuda a definir o que fazer |
 | **Autonomia** | Precisa de direção e revisão frequente | Precisa de direção nas decisões grandes | Dá direção aos outros; sabe quando pedir ajuda e a quem |
 | **Código** | Código que funciona, legível, com testes básicos | Código bem estruturado, testável, que outros conseguem manter | Define padrões; enxerga o custo de manutenção de longo prazo |
-| **Fundamentos** | HTTP, REST, SQL, OOP, Git, depuração, estruturas de dados básicas | Cache, filas, índices, transações, concorrência, segurança | Sistemas distribuídos, consistência, falhas, desempenho em escala |
+| **Fundamentos** | HTTP e redes (DNS, TCP, TLS), REST, SQL e ACID, concorrência vs paralelismo, OOP, Git, depuração, estruturas de dados básicas | Tudo do júnior mais fundo, escalabilidade e elasticidade, load balancer, cache, filas, índices, segurança | Sistemas distribuídos, consistência, falhas, desempenho em escala |
 | **Design** | Design de uma classe ou endpoint | Design de um serviço e da sua API | System design com trade-offs, evolução e custo |
 | **Operação** | Lê logs e reproduz um bug | Coloca em produção, monitora, participa de incidentes | Lidera incidentes, define SLOs, previne a classe inteira de problemas |
 | **Comunicação** | Faz boas perguntas, avisa quando trava | Explica decisões técnicas, faz code review útil | Escreve RFCs, convence, discorda bem, traduz técnica para negócio |
@@ -85,7 +116,7 @@ Tudo o que as entrevistas cobram é uma forma de testar isso.
 
 | Tema | Júnior | Pleno | Sênior | Itens da jornada |
 |------|:------:|:-----:|:------:|------------------|
-| HTTP, REST, como a web funciona | ●●● | ●●● | ●●● | O1, E01 |
+| HTTP, REST, redes (DNS, TCP/UDP, TLS) | ●●● | ●●● | ●●● | O1, E01 |
 | SQL, modelagem, índices, transações | ●●● | ●●● | ●●● | D1 a D4, E01, E11, M5 |
 | Escolha de banco, NoSQL, particionamento | ●○○ | ●●○ | ●●● | D5 a D9 |
 | Depurar e ler código alheio | ●●● | ●●● | ●●○ | O2, M2 |
@@ -93,14 +124,15 @@ Tudo o que as entrevistas cobram é uma forma de testar isso.
 | OOP, código limpo, refatoração | ●●● | ●●● | ●●○ | O4 |
 | Testes | ●●○ | ●●● | ●●● | O5, O13 |
 | SOLID e design patterns | ●●○ | ●●● | ●●○ | O6 |
-| Concorrência | ●○○ | ●●● | ●●● | O7, E04, E14 |
+| Concorrência, paralelismo, CPU vs I/O bound | ●●○ | ●●● | ●●● | O7, D3, E04, E14 |
+| Escalabilidade, elasticidade, load balancer | ○○○ | ●●● | ●●● | E03, E04, E09, E14 |
 | Arquitetura do código (camadas, hexagonal) | ●○○ | ●●● | ●●● | O8 |
 | Segurança | ●●○ | ●●● | ●●● | O10, E08, E15 |
 | Docker, CI/CD, observabilidade | ●○○ | ●●● | ●●● | O11, E09, E13, M2 |
 | Cache, filas, mensageria | ●○○ | ●●● | ●●● | E02, E05 |
 | System design | ○○○ | ●●○ | ●●● | E01 a E19 |
-| Sistemas distribuídos e consistência | ○○○ | ●○○ | ●●● | E04, E10, E15, E18 |
-| DDD e arquitetura de software | ○○○ | ●○○ | ●●● | O12, M6 |
+| Sistemas distribuídos, consistência, sagas | ○○○ | ●○○ | ●●● | E04, E10, E15, E18 |
+| DDD, arquitetura, migração de monolito | ○○○ | ●○○ | ●●● | O12, E12, M6 |
 | IA no código e em produto | ●○○ | ●●○ | ●●● | E17, O13, M1 |
 | Operação, incidentes, custo | ○○○ | ●●○ | ●●● | M2, M7 |
 | Comunicação, RFC, reunião | ●○○ | ●●○ | ●●● | rodadas de reunião, M4 |

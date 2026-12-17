@@ -27,7 +27,7 @@ O status de cada item fica no README dele. O que se espera de cada nível está 
 | D2 | [Treino de dados: índices e plano de execução](dados/D2-indices-e-explain/README.md) |
 | O5 | [Testes automatizados e TDD](oficina/O5-testes-automatizados/README.md) |
 | O6 | [SOLID e design patterns](oficina/O6-solid-e-design-patterns/README.md) |
-| O7 | [Concorrência na prática](oficina/O7-concorrencia/README.md) |
+| O7 | [Concorrência, paralelismo e race conditions](oficina/O7-concorrencia/README.md) |
 | E04 | [Contador de views e likes](trilha/04-contador-de-likes/README.md) |
 | M1 | [Revisar um design gerado por IA](senior/M1-revisao-de-design/README.md) |
 | D3 | [Treino de dados: transações e concorrência](dados/D3-transacoes-e-concorrencia/README.md) |

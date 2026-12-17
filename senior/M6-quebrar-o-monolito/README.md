@@ -10,7 +10,7 @@ O app de entregas é um monolito de 8 anos e 4 times pisam no pé um do outro. A
 
 ## O que você treina
 
-Domain-Driven Design: domínios, bounded contexts, mapa de contextos, event storming, lei de Conway, quando NÃO quebrar o monolito.
+Domain-Driven Design: domínios, bounded contexts, mapa de contextos, event storming, lei de Conway, quando NÃO quebrar o monolito, e como migrar sem parar o negócio: strangler fig (extrair uma fatia por vez atrás de um proxy), anti-corruption layer, o banco compartilhado como o nó mais difícil de desatar, e como usar IA para mapear dependências e acelerar a extração sem terceirizar o julgamento.
 
 ## Entregável
 
@@ -23,7 +23,7 @@ O CTO entusiasmado com microsserviços e um tech lead que acha tudo isso desnece
 ## Leitura
 
 - **Essencial:** *Learning Domain-Driven Design* (Vlad Khononov), parte de design estratégico (contextos delimitados, mapa de contextos).
-- **Essencial:** *Monolith to Microservices* (Sam Newman).
+- **Essencial:** *Monolith to Microservices* (Sam Newman), publicado no Brasil como *Migrando Sistemas Monolíticos para Microsserviços*. O livro que o vídeo de referência recomenda para esta conversa.
 - **Aprofundar:** *Software Architecture: The Hard Parts*; *Team Topologies* (Skelton e Pais), sobre como a estrutura dos times molda a arquitetura.
 
 ## Tentativas

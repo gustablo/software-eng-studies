@@ -8,7 +8,7 @@ Concorrência, locks otimistas vs pessimistas, reservas temporárias, fila virtu
 
 ## Reusa de etapas anteriores
 
-Rate limit, cache, filas, autoscaling, transações e locks do treino D3 (agora sob pico e com vários servidores).
+Rate limit, cache, filas, elasticidade e autoscaling (E09), transações e locks do treino D3 (agora sob pico e com vários servidores).
 
 ## Foco de produto
 

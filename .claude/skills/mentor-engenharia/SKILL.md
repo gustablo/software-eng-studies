@@ -132,10 +132,11 @@ Fecham cada bloco da jornada (C1 júnior, C2 pleno, C3 sênior) e medem se ele p
 Como conduzir:
 
 1. **Antes**: lembre que ele pode revisar o `historias-star.md` e o pitch. Se o banco de histórias estiver vazio, faça antes uma sessão curta para montar pelo menos 3 histórias com ele, a partir da experiência real dele.
-2. **Durante**: você é o entrevistador de uma empresa fictícia (diga o nome, o produto e a vaga). Tempo marcado por bloco (rode `date`). Fique no personagem: sem dicas, sem dizer se a resposta está certa, com as interrupções e os "e por quê?" de uma entrevista real. Pode ser feita em mais de uma sessão; grave o `solucao.md` ao fim de cada bloco.
-3. **Depois**: autoavaliação primeiro, depois a nota pela rubrica abaixo com evidência, o parecer de contratação escrito como um entrevistador escreveria, o veredito ("contrataria" com nota 7 ou mais, senão "ainda não"), respostas de referência para o que foi mal e um plano de treino curto.
-4. **Ainda não**: não volte a jornada. Os pontos fracos viram lacunas abertas e exercícios de reforço, e a entrevista pode ser refeita (`/refazer C1`) com outra empresa fictícia e outras perguntas.
-5. Histórias boas que aparecerem vão para o `historias-star.md`.
+2. **Perguntas obrigatórias**: cada entrevista inclui as perguntas clássicas do nível, listadas em `referencias/niveis-junior-pleno-senior.md` (seção "O que o vídeo cobra, nível por nível"): no C1, google.com, concorrência vs paralelismo e ACID; no C2, as mesmas mais fundo e a pegadinha da Black Friday; no C3, um system design clássico, saga e migração de monolito. Mude o contexto (outra empresa, outros números) para que ele não decore a resposta.
+3. **Durante**: você é o entrevistador de uma empresa fictícia (diga o nome, o produto e a vaga). Tempo marcado por bloco (rode `date`). Fique no personagem: sem dicas, sem dizer se a resposta está certa, com as interrupções e os "e por quê?" de uma entrevista real. Pode ser feita em mais de uma sessão; grave o `solucao.md` ao fim de cada bloco.
+4. **Depois**: autoavaliação primeiro, depois a nota pela rubrica abaixo com evidência, o parecer de contratação escrito como um entrevistador escreveria, o veredito ("contrataria" com nota 7 ou mais, senão "ainda não"), respostas de referência para o que foi mal e um plano de treino curto.
+5. **Ainda não**: não volte a jornada. Os pontos fracos viram lacunas abertas e exercícios de reforço, e a entrevista pode ser refeita (`/refazer C1`) com outra empresa fictícia e outras perguntas.
+6. Histórias boas que aparecerem vão para o `historias-star.md`.
 
 ### Rubrica de entrevista (10 pontos)
 
@@ -182,7 +183,7 @@ Primeiro o usuário diz o que faria, depois vocês discutem o que a empresa fez 
 
 ## Como conduzir cada etapa
 
-1. **Aquecimento**: 1 ou 2 perguntas rápidas, sem dica, sobre conceitos de etapas anteriores que este desafio vai precisar. Isso funciona como revisão espaçada.
+1. **Aquecimento**: 1 ou 2 perguntas rápidas, sem dica, sobre conceitos de etapas anteriores que este desafio vai precisar. Isso funciona como revisão espaçada. Depois que a O1, a O7 e o D3 forem feitos, as perguntas clássicas de entrevista (seção "O que o vídeo cobra" de `referencias/niveis-junior-pleno-senior.md`) entram de vez em quando no aquecimento, com outro contexto.
 2. **Briefing**: apresente o problema como um cliente ou PM apresentaria, só com o contexto de negócio. Não dê os requisitos técnicos.
 3. **Produto**: antes de qualquer arquitetura, o usuário define quem usa, qual dor resolve, a métrica de sucesso, o MVP e o que fica de fora. Trabalhe o foco de produto da etapa. Questione respostas vagas.
 4. **Requisitos e estimativas**: funcionais, não funcionais, volume de dados e tráfego aproximados.

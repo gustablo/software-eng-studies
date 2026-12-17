@@ -134,7 +134,7 @@ Os livros e materiais gratuitos que cobrem a jornada inteira, separados por tema
 | Livro | Nível | Para quê | Onde |
 |-------|-------|----------|------|
 | *Building Microservices* (Sam Newman, 2ª ed.) | pleno → sênior | Quando e como | E12 |
-| *Monolith to Microservices* (Sam Newman) | sênior | Migração gradual, strangler fig | E12, M6 |
+| *Monolith to Microservices* (Sam Newman; em português, *Migrando Sistemas Monolíticos para Microsserviços*) | sênior | Migração gradual, strangler fig | E12, M6 |
 | *Microservices Patterns* (Chris Richardson) | sênior | Sagas, CQRS, event sourcing | E15 |
 | *Release It!* (Michael Nygard, 2ª ed.) | pleno → sênior | Estabilidade em produção | E05, E12, M2 |
 | *Kafka: The Definitive Guide* (2ª ed.) | pleno | Kafka por dentro | E05 |

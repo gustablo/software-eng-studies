@@ -10,7 +10,7 @@
 | Bloco | Tempo | O que acontece |
 |-------|-------|----------------|
 | Apresentação | 5 min | Pitch e o projeto do qual você mais se orgulha, com o seu papel exato nele. |
-| Conceitos e stack | 15 min | Perguntas em profundidade: cache e invalidação, filas e idempotência, índices e isolamento, autenticação, testes, concorrência. Cada resposta leva um "e por quê?". |
+| Conceitos e stack | 15 min | As clássicas do júnior, agora com mais profundidade, e as de escala: vertical vs horizontal, elasticidade e autoscaling, load balancer de camada 4 vs 7 e seus algoritmos. Uma é obrigatória e tem pegadinha: "um e-commerce recebe 50 vezes mais acessos só na Black Friday; como você escala?" (escalar de vez para o pico é desperdício; o certo é elasticidade). Depois, cache e invalidação, filas e idempotência, índices e isolamento, autenticação. Cada resposta leva um "e por quê?". |
 | Live coding | 25 min | 1 problema médio, no nível da O9. |
 | Mini system design | 20 min | Um sistema parecido com um que você já desenhou, em outro contexto, com foco em trade-offs. |
 | Comportamental | 10 min | Um conflito técnico com um colega e uma falha em produção da qual você participou. |

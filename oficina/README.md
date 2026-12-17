@@ -12,7 +12,7 @@ Você usa a linguagem que já usa no trabalho (o mentor pergunta na primeira ofi
 | [O4: Código limpo e refatoração](O4-codigo-limpo-e-refatoracao/README.md) | oficina O3 | não iniciada |
 | [O5: Testes automatizados e TDD](O5-testes-automatizados/README.md) | treino D2 | não iniciada |
 | [O6: SOLID e design patterns](O6-solid-e-design-patterns/README.md) | oficina O5 | não iniciada |
-| [O7: Concorrência na prática](O7-concorrencia/README.md) | oficina O6 | não iniciada |
+| [O7: Concorrência, paralelismo e race conditions](O7-concorrencia/README.md) | oficina O6 | não iniciada |
 | [O8: Arquitetura do código: camadas e hexagonal](O8-arquitetura-do-codigo/README.md) | etapa 05 | não iniciada |
 | [O9: Live coding 2: árvores, grafos e heaps](O9-algoritmos-arvores-e-grafos/README.md) | missão M2 | não iniciada |
 | [O10: Segurança na prática](O10-seguranca-na-pratica/README.md) | etapa 08 | não iniciada |
