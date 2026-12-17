@@ -1,8 +1,15 @@
 # software-eng-studies
 
-Meus estudos de **system design** e **produto**, com o Claude como mentor socrático.
+Meus estudos de **código**, **system design** e **produto**, de júnior a sênior, com o Claude como mentor socrático.
 
-Em vez de decorar teoria, eu sigo uma [jornada](jornada.md) única: 19 desafios de system design (do encurtador de links ao Pix, ao Google Docs e a um assistente com IA) com 8 missões sêniores intercaladas (incidente às 3h, migração sem downtime, RFC defendida em reunião, DDD, custo de cloud, discovery de produto...). Cada passo cobra os anteriores e me obriga a pensar como produto antes de pensar em arquitetura. Eu nunca escolho o que estudar: é só entrar e dizer "bora". A trilha cobre os roadmaps de [System Design](https://roadmap.sh/system-design) e [Backend](https://roadmap.sh/backend) do roadmap.sh.
+Em vez de decorar teoria, eu sigo uma [jornada](jornada.md) única, em três blocos (base de júnior, autonomia de pleno, julgamento de sênior), com quatro tipos de desafio na mesma fila:
+
+- **19 desafios de system design** (do encurtador de links ao Pix, ao Google Docs e a um assistente com IA);
+- **13 oficinas de código** (live coding, SQL, código limpo, testes, design patterns, concorrência, arquitetura hexagonal, segurança, Docker e CI/CD, DDD, programar com IA);
+- **8 missões sêniores** (incidente às 3h, migração sem downtime, RFC defendida em reunião, DDD, custo de cloud, discovery de produto...);
+- **3 entrevistas simuladas**, uma no fim de cada bloco, para saber se eu passaria numa entrevista daquele nível.
+
+Cada passo cobra os anteriores e me obriga a pensar como produto antes de pensar em arquitetura. Eu nunca escolho o que estudar: é só entrar e dizer "bora". A jornada cobre os roadmaps de [Backend](https://roadmap.sh/backend), [System Design](https://roadmap.sh/system-design), [Software Design and Architecture](https://roadmap.sh/software-design-architecture) e [Software Architect](https://roadmap.sh/software-architect) do roadmap.sh. O que cada nível cobra está em [referencias/niveis-junior-pleno-senior.md](referencias/niveis-junior-pleno-senior.md) e os livros, ligados a cada item, em [referencias/livros.md](referencias/livros.md).
 
 Tudo o que eu faço fica registrado aqui: cada tentativa de cada problema, os diagramas, a revisão do mentor, os conceitos aprendidos e o meu progresso.
 
@@ -61,7 +68,11 @@ Também dá para só conversar: perguntar um conceito, pedir uma dica, colar um 
 
 ```
 progresso/        estado atual e histórico de sessões
-trilha/           os 19 degraus; cada um com as suas tentativas versionadas
+trilha/           os 19 degraus de system design; cada um com as suas tentativas versionadas
+oficina/          as 13 oficinas de código
+senior/           as 8 missões sêniores
+entrevistas/      as 3 entrevistas simuladas
+referencias/      o que cada nível cobra e a biblioteca
 livres/           desafios avulsos
 casos-reais/      estudos de caso
 conceitos/        uma nota por conceito aprendido, para revisar
@@ -69,6 +80,6 @@ templates/        modelos usados pelo mentor
 .claude/          a skill do mentor e os comandos
 ```
 
-## A trilha
+## A jornada
 
-Veja [trilha/README.md](trilha/README.md).
+Veja [jornada.md](jornada.md). Índices por tipo: [trilha](trilha/README.md), [oficinas](oficina/README.md), [missões](senior/README.md) e [entrevistas](entrevistas/README.md).

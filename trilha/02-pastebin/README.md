@@ -18,6 +18,11 @@ O que é grátis vs pago, e limites de uso.
 
 Caching, Cache-aside, Write-through, Write-behind, Refresh-ahead, CDN, Push/Pull CDNs, Redis
 
+## Leitura
+
+- **Essencial:** *Web Scalability for Startup Engineers* (Artur Ejsmont), capítulo de cache.
+- **Grátis:** *The System Design Primer*, seções de cache e CDN; documentação do Redis sobre expiração e políticas de remoção (eviction).
+
 ## Tentativas
 
 | # | Data | Nota | Resultado | Pasta |

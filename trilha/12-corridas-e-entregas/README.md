@@ -22,6 +22,12 @@ Uber migrando de Postgres para MySQL.
 
 Microservices, Monolith, gRPC, Service discovery, Service mesh, Sidecar, Ambassador, Circuit breaker, Bulkhead, Graceful degradation, Strangler fig, Anti-corruption layer
 
+## Leitura
+
+- **Essencial:** *Building Microservices* (Sam Newman, 2ª ed.).
+- **Essencial:** *Release It!* (Nygard), circuit breaker e bulkhead.
+- **Aprofundar:** *Monolith to Microservices* (Sam Newman), strangler fig na prática; *Microservices Patterns* (Chris Richardson).
+
 ## Tentativas
 
 | # | Data | Nota | Resultado | Pasta |

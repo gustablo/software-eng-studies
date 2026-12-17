@@ -20,6 +20,12 @@ O mapa de contextos, a proposta de corte (ou a defesa de não cortar) e a ordem 
 
 O CTO entusiasmado com microsserviços e um tech lead que acha tudo isso desnecessário.
 
+## Leitura
+
+- **Essencial:** *Learning Domain-Driven Design* (Vlad Khononov), parte de design estratégico (contextos delimitados, mapa de contextos).
+- **Essencial:** *Monolith to Microservices* (Sam Newman).
+- **Aprofundar:** *Software Architecture: The Hard Parts*; *Team Topologies* (Skelton e Pais), sobre como a estrutura dos times molda a arquitetura.
+
 ## Tentativas
 
 | # | Data | Nota | Resultado | Pasta |

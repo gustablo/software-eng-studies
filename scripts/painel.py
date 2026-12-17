@@ -13,6 +13,9 @@ import re
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CRITERIOS = [("Produto", 2.0), ("Requisitos", 1.0), ("Arquitetura", 2.0), ("Dados", 1.5),
              ("Escala", 1.5), ("Trade-offs", 1.0), ("Reviravolta", 1.0)]
+CRITERIOS_OFICINA = [("Entendimento", 1.5), ("Correção", 2.0), ("Design", 2.0), ("Testes", 1.5),
+                     ("Complexidade", 1.0), ("Explicação", 1.0), ("Reviravolta", 1.0)]
+TIPOS = {"E": ("", ""), "M": ("missao", "sênior"), "O": ("oficina", "código"), "C": ("entrevista", "entrevista")}
 
 
 def ler(caminho):
@@ -47,11 +50,11 @@ def linhas_tabela(texto):
 # ---------- dados ----------
 etapas = []  # itens da jornada, na ordem
 for linha in ler("jornada.md").splitlines():
-    m = re.match(r"^\|\s*([EM]\d+)\s*\|\s*\[(.+?)\]\((.+?)\)", linha)
+    m = re.match(r"^\|\s*([EMOC]\d+)\s*\|\s*\[(.+?)\]\((.+?)\)", linha)
     if not m:
         continue
     status = re.search(r"\*\*Status:\*\*\s*(.+)", ler(m.group(3)))
-    etapas.append({"n": m.group(1), "titulo": m.group(2), "missao": m.group(1).startswith("M"),
+    etapas.append({"n": m.group(1), "titulo": m.group(2), "tipo": m.group(1)[0],
                    "status": (status.group(1).strip().lower() if status else "não iniciada")})
 
 notas = []
@@ -63,13 +66,20 @@ for c in linhas_tabela(ler("progresso/notas.md")):
         continue
     notas.append({"data": c[0], "etapa": c[1], "tentativa": c[2],
                   "crit": [num(x) for x in c[3:10]], "nota": nota, "resultado": c[11],
-                  "auto": num(c[12]) if len(c) > 12 else None})
+                  "auto": num(c[12]) if len(c) > 12 else None, "tipo": "E"})
 
-for c in linhas_tabela(ler("progresso/notas-senior.md")):
-    if len(c) < 11 or num(c[9]) is None:
+for c in linhas_tabela(ler("progresso/notas-oficina.md")):
+    if len(c) < 12 or num(c[10]) is None:
         continue
-    notas.append({"data": c[0], "etapa": c[1], "tentativa": c[2], "crit": [None] * 7, "nota": num(c[9]),
-                  "resultado": c[10], "auto": num(c[11]) if len(c) > 11 else None, "missao": True})
+    notas.append({"data": c[0], "etapa": c[1], "tentativa": c[2], "crit": [num(x) for x in c[3:10]],
+                  "nota": num(c[10]), "resultado": c[11], "auto": num(c[12]) if len(c) > 12 else None, "tipo": "O"})
+
+for arquivo, tipo in (("progresso/notas-senior.md", "M"), ("progresso/notas-entrevistas.md", "C")):
+    for c in linhas_tabela(ler(arquivo)):
+        if len(c) < 11 or num(c[9]) is None:
+            continue
+        notas.append({"data": c[0], "etapa": c[1], "tentativa": c[2], "crit": [None] * 7, "nota": num(c[9]),
+                      "resultado": c[10], "auto": num(c[11]) if len(c) > 11 else None, "tipo": tipo})
 notas.sort(key=lambda d: d["data"])
 
 reunioes = [{"data": c[0], "nota": num(c[6])} for c in linhas_tabela(ler("progresso/reunioes.md"))
@@ -138,7 +148,7 @@ def linha_notas(dados):
     if len(pts) > 1:
         svg.append("<polyline points='" + " ".join(f"{x:.1f},{y:.1f}" for x, y in pts) + "' class='traco'/>")
     for (x, y), d in zip(pts, dados):
-        cls = ("ponto missao" if d.get("missao") else "ponto ok") if d["nota"] >= 7 else "ponto ruim"
+        cls = ("ponto " + (TIPOS[d["tipo"]][0] or "ok")) if d["nota"] >= 7 else "ponto ruim"
         svg.append(f"<circle cx='{x:.1f}' cy='{y:.1f}' r='5' class='{cls}'><title>{esc(d['etapa'])} "
                    f"({esc(d['tentativa'])}): {br(d['nota'])}</title></circle>"
                    f"<text x='{x:.1f}' y='{y - 10:.1f}' text-anchor='middle' class='valor'>{br(d['nota'])}</text>"
@@ -147,12 +157,12 @@ def linha_notas(dados):
     return "".join(svg)
 
 
-def barras_criterios(dados):
-    dados = [d for d in dados if not d.get("missao")]
+def barras_criterios(dados, tipo="E", criterios=CRITERIOS):
+    dados = [d for d in dados if d["tipo"] == tipo]
     if not dados:
         return "<p class='vazio'>Aparece depois do primeiro desafio avaliado.</p>"
     linhas = []
-    for i, (nome, maximo) in enumerate(CRITERIOS):
+    for i, (nome, maximo) in enumerate(criterios):
         vals = [d["crit"][i] for d in dados if d["crit"][i] is not None]
         pct = (sum(vals) / len(vals) / maximo * 100) if vals else 0
         cls = "ok" if pct >= 70 else ("medio" if pct >= 50 else "ruim")
@@ -162,10 +172,16 @@ def barras_criterios(dados):
 
 
 ICONE = {"concluída": "✅", "em andamento": "👉", "não iniciada": "·"}
+
+
+def tag(tipo):
+    classe, rotulo = TIPOS[tipo]
+    return f" <em class='tag {classe}'>{rotulo}</em>" if rotulo else ""
+
+
 escada = "".join(
     f"<li class='degrau {('feito' if e['status'] == 'concluída' else 'atual' if e['status'] == 'em andamento' else '')}'>"
-    f"<span class='num'>{esc(e['n'])}</span><span class='nome'>{esc(e['titulo'])}"
-    f"{' <em class=tag>sênior</em>' if e['missao'] else ''}</span>"
+    f"<span class='num'>{esc(e['n'])}</span><span class='nome'>{esc(e['titulo'])}{tag(e['tipo'])}</span>"
     f"<span class='st'>{ICONE.get(e['status'], '·')}</span></li>" for e in etapas)
 
 feitas = sum(1 for e in etapas if e["status"] == "concluída")
@@ -197,8 +213,9 @@ h1 {{ font-size:26px; margin:0 0 4px; }} h2 {{ font-size:15px; margin:0 0 14px; 
 .num {{ font-variant-numeric:tabular-nums; width:30px; color:var(--mut); }} .nome {{ flex:1; }}
 svg {{ width:100%; height:auto; }} .grade {{ fill:none; stroke:var(--ln); }} .meta {{ stroke:var(--ok); stroke-dasharray:4 4; }}
 .area {{ fill:color-mix(in srgb,var(--ac) 22%,transparent); stroke:var(--ac); stroke-width:2; }}
-.ponto {{ fill:var(--ac); }} .ponto.ok {{ fill:var(--ok); }} .ponto.ruim {{ fill:var(--bad); }} .ponto.missao {{ fill:#9333ea; }}
+.ponto {{ fill:var(--ac); }} .ponto.ok {{ fill:var(--ok); }} .ponto.ruim {{ fill:var(--bad); }} .ponto.missao {{ fill:#9333ea; }} .ponto.oficina {{ fill:#0891b2; }} .ponto.entrevista {{ fill:#d97706; }}
 .tag {{ font-style:normal; font-size:11px; padding:1px 7px; border-radius:99px; background:color-mix(in srgb,#9333ea 18%,transparent); color:#9333ea; margin-left:6px; }}
+.tag.oficina {{ background:color-mix(in srgb,#0891b2 18%,transparent); color:#0891b2; }} .tag.entrevista {{ background:color-mix(in srgb,#d97706 18%,transparent); color:#d97706; }}
 h2 small {{ text-transform:none; font-weight:400; letter-spacing:0; }}
 .traco {{ fill:none; stroke:var(--ac); stroke-width:2.5; }}
 .rotulo {{ fill:var(--mut); font-size:11px; }} .valor {{ fill:var(--tx); font-size:12px; font-weight:600; }}
@@ -213,7 +230,7 @@ h2 small {{ text-transform:none; font-weight:400; letter-spacing:0; }}
 .prox {{ border-left:3px solid var(--ac); }}
 </style></head><body><main>
 <h1>Painel de estudos</h1>
-<p class="sub">System design + produto · agora: {esc(etapa_atual.group(1).strip() if etapa_atual else '—')}</p>
+<p class="sub">Código, system design e produto · agora: {esc(etapa_atual.group(1).strip() if etapa_atual else '—')}</p>
 <section class="kpis">
   <div class="kpi"><b>{feitas}/{len(etapas)}</b><span>itens da jornada concluídos</span></div>
   <div class="kpi"><b>{br(media) if media is not None else '—'}</b><span>nota média</span></div>
@@ -229,10 +246,11 @@ h2 small {{ text-transform:none; font-weight:400; letter-spacing:0; }}
   <div class="card"><h2>A jornada</h2><ol class="escada">{escada}</ol></div>
   <div class="coluna">
     <div class="card"><h2>Mapa de habilidades</h2>{radar(mapa)}</div>
-    <div class="card"><h2>Onde ganho e perco pontos</h2>{barras_criterios(notas)}</div>
+    <div class="card"><h2>Onde ganho e perco pontos <small>(system design)</small></h2>{barras_criterios(notas)}</div>
+    <div class="card"><h2>Onde ganho e perco pontos <small>(oficinas de código)</small></h2>{barras_criterios(notas, "O", CRITERIOS_OFICINA)}</div>
   </div>
 </section>
-<div class="card" style="margin-bottom:16px"><h2>Evolução das notas <small>(verde: etapa · roxo: missão sênior)</small></h2>{linha_notas(notas)}</div>
+<div class="card" style="margin-bottom:16px"><h2>Evolução das notas <small>(verde: etapa · azul: oficina · roxo: missão · laranja: entrevista · vermelho: abaixo de 7)</small></h2>{linha_notas(notas)}</div>
 <div class="card" style="margin-bottom:16px"><h2>Rodadas de reunião</h2>{linha_notas([{"etapa": r["data"][5:], "tentativa": "", "nota": r["nota"]} for r in reunioes]) if reunioes else "<p class='vazio'>Cada sessão tem uma rodada de reunião. A evolução aparece aqui.</p>"}</div>
 <div class="card"><h2>Conceitos</h2>{lista_conceitos}</div>
 </main></body></html>

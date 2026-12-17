@@ -22,6 +22,12 @@ Netflix e o chaos engineering.
 
 Pipes and filters, Availability in numbers, Availability patterns, Fail-over, Geodes, Deployment stamps, CI/CD
 
+## Leitura
+
+- **Essencial:** *System Design Interview*, vol. 1 (Alex Xu), capítulo 14 (YouTube).
+- **Grátis:** *Site Reliability Engineering* (Google, sre.google/books), capítulos de SLOs e de lançamentos seguros.
+- **Aprofundar:** *Continuous Delivery* (Humble e Farley); *Cloud FinOps* (Storment e Fuller, 2ª ed.).
+
 ## Tentativas
 
 | # | Data | Nota | Resultado | Pasta |

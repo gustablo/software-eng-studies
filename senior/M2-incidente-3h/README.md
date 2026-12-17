@@ -20,6 +20,12 @@ A linha do tempo do incidente, as mensagens de status que você mandou e um post
 
 Suporte desesperado, o head de engenharia pedindo status, um colega sugerindo reiniciar tudo.
 
+## Leitura
+
+- **Essencial:** *Site Reliability Engineering* (Google, grátis em sre.google/books), capítulos 12 (troubleshooting), 14 (gerenciando incidentes) e 15 (cultura de postmortem).
+- **Grátis:** Guia de resposta a incidentes da PagerDuty (response.pagerduty.com).
+- **Aprofundar:** *Implementing Service Level Objectives* (Alex Hidalgo).
+
 ## Tentativas
 
 | # | Data | Nota | Resultado | Pasta |

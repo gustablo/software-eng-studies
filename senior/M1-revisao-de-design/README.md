@@ -20,6 +20,11 @@ Comentários de revisão priorizados (bloqueante / importante / sugestão) e um 
 
 O colega autor, que defende o design.
 
+## Leitura
+
+- **Essencial:** Guia de code review do Google (google.github.io/eng-practices), grátis: serve igual para revisar design.
+- **Aprofundar:** *Design It!* (Michael Keeling) e *Software Architecture: The Hard Parts*, sobre avaliar trade-offs.
+
 ## Tentativas
 
 | # | Data | Nota | Resultado | Pasta |

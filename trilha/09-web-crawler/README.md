@@ -18,6 +18,12 @@ Atualidade (freshness) vs custo de infra.
 
 Horizontal scaling, Containers, Serverless, Twelve-factor apps, Scheduler agent supervisor, Queue-based load leveling
 
+## Leitura
+
+- **Essencial:** *System Design Interview*, vol. 1 (Alex Xu), capítulo 9 (web crawler).
+- **Grátis:** The Twelve-Factor App (12factor.net/pt_br).
+- **Aprofundar:** *Docker Deep Dive* (Nigel Poulton).
+
 ## Tentativas
 
 | # | Data | Nota | Resultado | Pasta |

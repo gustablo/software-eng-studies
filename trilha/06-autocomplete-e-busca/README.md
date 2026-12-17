@@ -18,6 +18,12 @@ Relevância vs personalização; como medir se ajudou.
 
 Search engines, Elasticsearch, Client/Web server/Application/Database caching
 
+## Leitura
+
+- **Essencial:** *System Design Interview*, vol. 1 (Alex Xu), capítulo 13 (autocomplete).
+- **Aprofundar:** *Relevant Search* (Turnbull e Berryman), sobre relevância em Elasticsearch/Solr.
+- **Grátis:** *Introduction to Information Retrieval* (Manning, Raghavan e Schütze), capítulo 1 (índice invertido), grátis no site de Stanford.
+
 ## Tentativas
 
 | # | Data | Nota | Resultado | Pasta |

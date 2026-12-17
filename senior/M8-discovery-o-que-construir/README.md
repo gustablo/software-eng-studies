@@ -20,6 +20,12 @@ Um documento de discovery: o problema validado (ou não), as hipóteses, o teste
 
 Usuários entrevistados (o mentor faz o papel deles) e o diretor ansioso pelo lançamento.
 
+## Leitura
+
+- **Essencial:** *Continuous Discovery Habits* (Teresa Torres).
+- **Essencial:** *The Mom Test* (Rob Fitzpatrick), curto: como conversar com usuários sem ouvir mentiras educadas.
+- **Aprofundar:** *Inspired* (Marty Cagan, 2ª ed.) e *Escaping the Build Trap* (Melissa Perri).
+
 ## Tentativas
 
 | # | Data | Nota | Resultado | Pasta |

@@ -20,6 +20,12 @@ O plano de migração em fases, com critérios de avanço e de rollback em cada 
 
 O SRE preocupado com risco e o PM que quer saber quando acaba.
 
+## Leitura
+
+- **Grátis:** "Parallel Change" (expand/contract, em martinfowler.com) e "Online migrations at scale" (blog da Stripe).
+- **Essencial:** *Designing Data-Intensive Applications* (Kleppmann e Riccomini, 2ª ed., 2026; a 1ª ed. de 2017 também serve), capítulo de codificação e evolução de esquemas.
+- **Aprofundar:** *Refactoring Databases* (Ambler e Sadalage).
+
 ## Tentativas
 
 | # | Data | Nota | Resultado | Pasta |

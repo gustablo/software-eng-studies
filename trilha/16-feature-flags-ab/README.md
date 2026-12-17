@@ -18,6 +18,12 @@ Como tomar decisões com dados; significância e armadilhas.
 
 External config store, Telemetry, Time-series databases, Usage monitoring
 
+## Leitura
+
+- **Essencial:** *Trustworthy Online Controlled Experiments* (Kohavi, Tang e Xu), o livro de testes A/B.
+- **Grátis:** "Feature Toggles" (Pete Hodgson, em martinfowler.com).
+- **Aprofundar:** *System Design Interview*, vol. 2 (Alex Xu e Sahn Lam), capítulos 5 (monitoramento de métricas) e 6 (agregação de eventos).
+
 ## Tentativas
 
 | # | Data | Nota | Resultado | Pasta |

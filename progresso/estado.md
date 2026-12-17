@@ -6,11 +6,16 @@
 **Tentativa atual:** —
 **Fase em que parou:** —
 **Última sessão:** —
+**Linguagem das oficinas:** — (o mentor pergunta na primeira oficina)
 
 ## Mapa de habilidades
 
 ```
 Fundamentos             ░░░░░  0/5
+Algoritmos e estruturas ░░░░░  0/5
+Código e design         ░░░░░  0/5
+Testes e qualidade      ░░░░░  0/5
+Entrevistas             ░░░░░  0/5
 Operação                ░░░░░  0/5
 Comunicação/influência  ░░░░░  0/5
 APIs e comunicação      ░░░░░  0/5
@@ -30,10 +35,14 @@ Produto                 ░░░░░  0/5
 
 - (nenhuma ainda)
 
+## Leituras em andamento
+
+- (nenhuma ainda)
+
 ## Exercícios de reforço pendentes
 
 - (nenhum ainda)
 
 ## Próxima ação
 
-Rodar `/estudar` para fazer o diagnóstico e começar a trilha.
+Rodar `/estudar` para fazer o diagnóstico e começar a jornada pelo bloco 1 (O1: a web na prática).

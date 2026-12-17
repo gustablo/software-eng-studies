@@ -20,6 +20,12 @@ A RFC, o ADR e o registro da reunião: as objeções que surgiram e como você r
 
 Um sênior cético, um PM preocupado com prazo e um colega de segurança, cada um com objeções.
 
+## Leitura
+
+- **Grátis:** "Design Docs at Google" (Malte Ubl, industrialempathy.com) e "Documenting Architecture Decisions" (Michael Nygard, o artigo que criou os ADRs).
+- **Essencial:** *The Staff Engineer's Path* (Tanya Reilly), capítulos sobre escrever, alinhar pessoas e influenciar sem autoridade.
+- **Aprofundar:** *The Pyramid Principle* (Barbara Minto), para escrever e falar começando pela conclusão.
+
 ## Tentativas
 
 | # | Data | Nota | Resultado | Pasta |

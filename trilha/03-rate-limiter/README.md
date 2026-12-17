@@ -18,6 +18,12 @@ O impacto de bloquear um cliente pagante; limites por plano.
 
 Throttling, Load balancers, Layer 4/7 load balancing, LB vs reverse proxy, Gateway routing/offloading
 
+## Leitura
+
+- **Essencial:** *System Design Interview*, vol. 1 (Alex Xu), capítulo 4 (rate limiter).
+- **Grátis:** "Scaling your API with rate limiters" (blog da Stripe) e a documentação do NGINX sobre limitação de requisições.
+- **Aprofundar:** *Web Scalability for Startup Engineers*, capítulo da camada de front-end (load balancers e proxies).
+
 ## Tentativas
 
 | # | Data | Nota | Resultado | Pasta |

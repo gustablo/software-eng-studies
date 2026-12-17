@@ -22,6 +22,12 @@ Discord trocando de banco para guardar trilhões de mensagens.
 
 Long/short polling, Server-sent events, WebSockets, SQL vs NoSQL, Key-value/Document/Wide-column/Graph stores, Sharding
 
+## Leitura
+
+- **Essencial:** *System Design Interview*, vol. 1 (Alex Xu), capítulo 12 (chat).
+- **Essencial:** *Designing Data-Intensive Applications* (Kleppmann e Riccomini, 2ª ed., 2026; a 1ª ed. de 2017 também serve), capítulos de modelos de dados e de particionamento (sharding).
+- **Grátis:** *High Performance Browser Networking* (hpbn.co), capítulos de WebSocket e SSE.
+
 ## Tentativas
 
 | # | Data | Nota | Resultado | Pasta |

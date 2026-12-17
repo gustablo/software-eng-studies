@@ -18,6 +18,11 @@ Colaboração vs complexidade; o que o usuário espera ver.
 
 Leader election, Real-time data, Consistency patterns
 
+## Leitura
+
+- **Essencial:** *Designing Data-Intensive Applications* (Kleppmann e Riccomini, 2ª ed., 2026; a 1ª ed. de 2017 também serve), capítulos de replicação multi-líder (conflitos) e de consenso.
+- **Grátis:** "Local-first software" (Kleppmann e outros, Ink & Switch, 2019) e crdt.tech.
+
 ## Tentativas
 
 | # | Data | Nota | Resultado | Pasta |

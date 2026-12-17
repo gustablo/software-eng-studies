@@ -5,7 +5,7 @@ description: Começa ou continua os estudos de onde parou. Use quando o usuário
 Sessão de estudo. Use a skill mentor-engenharia e siga o CLAUDE.md. **Não pergunte o que o usuário quer estudar**: siga o roteiro da seção "A jornada" da skill.
 
 1. Leia `progresso/estado.md`, as últimas linhas de `progresso/historico.md` e `jornada.md`. Se `git status` mostrar mudanças não salvas de uma sessão anterior, salve-as primeiro (procedimento do `/salvar`).
-2. **Primeira vez** (sem diagnóstico): dê as boas-vindas em uma frase, faça o diagnóstico (4 a 6 perguntas variadas, uma por vez), decida a etapa de partida da trilha (na dúvida, a 01), grave o mapa inicial e siga para o item principal. Missões nunca são puladas pelo diagnóstico.
+2. **Primeira vez** (sem diagnóstico): dê as boas-vindas em uma frase, faça o diagnóstico (4 a 6 perguntas variadas, uma por vez), decida o item de partida da jornada (na dúvida, o primeiro: O1), grave o mapa inicial e siga para o item principal. O usuário disse que ainda não domina o básico de júnior: só pule uma etapa ou oficina do bloco 1 com evidência clara de domínio. Missões e entrevistas simuladas nunca são puladas pelo diagnóstico.
 3. **Demais vezes**, nesta ordem, sem pedir permissão para cada passo:
    - revisões vencidas (até 3 perguntas);
    - exercício de reforço pendente, se houver (ofereça; ele pode pular);

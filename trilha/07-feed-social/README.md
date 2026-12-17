@@ -22,6 +22,12 @@ Twitter e a "fail whale".
 
 Denormalization, Normalization, Materialized view, N+1 problem, GraphQL, Backends for frontend
 
+## Leitura
+
+- **Essencial:** *System Design Interview*, vol. 1 (Alex Xu), capítulo 11 (feed de notícias).
+- **Essencial:** *Designing Data-Intensive Applications* (Kleppmann e Riccomini, 2ª ed., 2026; a 1ª ed. de 2017 também serve), capítulo 1 (o exemplo do Twitter: fan-out na escrita vs na leitura).
+- **Aprofundar:** *Production Ready GraphQL* (Marc-André Giroux); artigo "Backends For Frontends" (Sam Newman).
+
 ## Tentativas
 
 | # | Data | Nota | Resultado | Pasta |

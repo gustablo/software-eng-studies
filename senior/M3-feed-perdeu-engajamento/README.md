@@ -20,6 +20,11 @@ Um diagnóstico de uma página: o que aconteceu, as evidências, o que não foi,
 
 O PM, que já tem um culpado em mente, e o CEO, que quer uma resposta simples.
 
+## Leitura
+
+- **Essencial:** *Lean Analytics* (Croll e Yoskovitz), sobre escolher e investigar métricas.
+- **Aprofundar:** *Trustworthy Online Controlled Experiments* (Kohavi, Tang e Xu), capítulos sobre armadilhas de métricas.
+
 ## Tentativas
 
 | # | Data | Nota | Resultado | Pasta |

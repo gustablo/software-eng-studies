@@ -20,6 +20,11 @@ Um plano de redução de custo priorizado: economia estimada, risco e impacto no
 
 O CFO focado no número e o PM defendendo a qualidade do vídeo.
 
+## Leitura
+
+- **Essencial:** *Cloud FinOps* (Storment e Fuller, 2ª ed.).
+- **Grátis:** AWS Well-Architected Framework, pilar de otimização de custo.
+
 ## Tentativas
 
 | # | Data | Nota | Resultado | Pasta |

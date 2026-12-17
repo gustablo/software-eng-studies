@@ -18,6 +18,12 @@ Tudo: é o seu produto.
 
 Todos
 
+## Leitura
+
+- **Essencial:** *Fundamentals of Software Architecture* (Richards e Ford, 2ª ed., 2025).
+- **Essencial:** *Software Architecture: The Hard Parts* (Ford, Richards, Sadalage e Dehghani), sobre análise de trade-offs.
+- **Referência:** *Designing Data-Intensive Applications* (Kleppmann e Riccomini, 2ª ed., 2026; a 1ª ed. de 2017 também serve), do começo ao fim, como consulta.
+
 ## Tentativas
 
 | # | Data | Nota | Resultado | Pasta |
