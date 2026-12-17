@@ -23,7 +23,8 @@ O CTO entusiasmado com microsserviços e um tech lead que acha tudo isso desnece
 ## Leitura
 
 - **Essencial:** *Learning Domain-Driven Design* (Vlad Khononov), parte de design estratégico (contextos delimitados, mapa de contextos).
-- **Essencial:** *Monolith to Microservices* (Sam Newman), publicado no Brasil como *Migrando Sistemas Monolíticos para Microsserviços*. O livro que o vídeo de referência recomenda para esta conversa.
+- **Essencial:** *Monolith to Microservices* (Sam Newman), publicado no Brasil pela Novatec como *Migrando Sistemas Monolíticos para Microsserviços*. O livro que o vídeo de referência recomenda para esta conversa.
+- **Grátis:** "Strangler Fig Application" (Martin Fowler), o guia da AWS em português "Decompor monólitos em microsserviços" e o resumo do InfoQ Brasil sobre as ideias do Newman. Links em [livros.md](../../referencias/livros.md#grátis-e-em-português-os-temas-do-vídeo).
 - **Aprofundar:** *Software Architecture: The Hard Parts*; *Team Topologies* (Skelton e Pais), sobre como a estrutura dos times molda a arquitetura.
 
 ## Tentativas

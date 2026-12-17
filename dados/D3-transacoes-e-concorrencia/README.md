@@ -35,7 +35,8 @@ ACID, Transactions, Isolation levels, Locking, Write-ahead log
 
 ## Leitura
 
-- **Essencial:** *Designing Data-Intensive Applications* (Kleppmann e Riccomini, 2ª ed., 2026), capítulo de transações (anomalias, níveis de isolamento, write skew).
+- **Comece por aqui (grátis, em português):** "Bancos de dados ACID explicados" (freeCodeCamp), link em [livros.md](../../referencias/livros.md#grátis-e-em-português-os-temas-do-vídeo).
+- **Essencial:** *Designing Data-Intensive Applications* (Kleppmann e Riccomini, 2ª ed., 2026; em português, *Projetando Aplicações com Uso Intensivo de Dados*, Novatec), capítulo de transações (anomalias, níveis de isolamento, write skew).
 - **Grátis:** Documentação do Postgres: "Transaction Isolation", "Explicit Locking" e "Reliability and the Write-Ahead Log".
 
 ## Tentativas

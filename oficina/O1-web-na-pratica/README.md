@@ -34,10 +34,12 @@ How does the internet work, What is HTTP, DNS, TCP/UDP, HTTPS, TLS/SSL, Browsers
 
 ## Leitura
 
-- **Essencial:** *High Performance Browser Networking* (Ilya Grigorik), capítulos de TCP, TLS e HTTP/1.1–2. Grátis em hpbn.co.
+- **Comece por aqui (grátis, em português):** o artigo do TabNews "O que acontece quando você digita uma URL e aperta Enter, com saídas reais do curl" e os episódios #123 e #124 da série "Introdução a Redes" do Akitando. Os links estão em [livros.md](../../referencias/livros.md#grátis-e-em-português-os-temas-do-vídeo).
+- **Essencial:** *High Performance Browser Networking* (Ilya Grigorik), capítulos 2 (TCP) e 4 (TLS), e os de HTTP/1.1–2. Grátis em hpbn.co.
 - **Essencial:** Guia de HTTP da MDN (developer.mozilla.org/pt-BR/docs/Web/HTTP), grátis e em português.
 - **Aprofundar:** *Redes de Computadores e a Internet* (Kurose e Ross), capítulos 2 e 3 (camada de aplicação, e camada de transporte: TCP, UDP e o handshake).
 - **Aprofundar:** *The Design of Web APIs* (Arnaud Lauret), para desenhar recursos e contratos.
+- **Aprofundar (grátis, em inglês):** o repositório alex/what-happens-when no GitHub, a resposta mais completa à pergunta do google.com; e os zines de Julia Evans (*Networking! ACK!*, *How DNS Works*).
 
 ## Tentativas
 

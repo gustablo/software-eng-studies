@@ -31,6 +31,7 @@ Concurrency, Parallelism, Processes and threads, Threads, Locks, Race conditions
 
 ## Leitura
 
+- **Comece por aqui (grátis, em português):** Akitando #43 e #44, "Concorrência e Paralelismo" partes 1 e 2. Depois, a palestra "Concurrency is not Parallelism" (Rob Pike). Os links estão em [livros.md](../../referencias/livros.md#grátis-e-em-português-os-temas-do-vídeo).
 - **Essencial:** *Operating Systems: Three Easy Pieces* (Arpaci-Dusseau), os capítulos 4 a 7 (processos, troca de contexto e escalonamento) e a parte de concorrência (capítulos 26 a 32). Grátis em ostep.org.
 - **Essencial:** *Designing Data-Intensive Applications*, o capítulo de transações (anomalias de concorrência, lost update, write skew).
 - **Aprofundar:** *Seven Concurrency Models in Seven Weeks* (Paul Butcher).

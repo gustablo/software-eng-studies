@@ -24,9 +24,10 @@ Microservices, Monolith, gRPC, Service discovery, Service mesh, Sidecar, Ambassa
 
 ## Leitura
 
-- **Essencial:** *Building Microservices* (Sam Newman, 2ª ed.).
+- **Essencial:** *Building Microservices* (Sam Newman, 2ª ed.; em português, *Criando Microsserviços*).
 - **Essencial:** *Release It!* (Nygard), circuit breaker e bulkhead.
-- **Aprofundar:** *Monolith to Microservices* (Sam Newman), strangler fig na prática; *Microservices Patterns* (Chris Richardson).
+- **Grátis:** "Strangler Fig Application" (Martin Fowler) e o guia da AWS em português "Decompor monólitos em microsserviços". Links em [livros.md](../../referencias/livros.md#grátis-e-em-português-os-temas-do-vídeo).
+- **Aprofundar:** *Monolith to Microservices* (Sam Newman; em português, *Migrando Sistemas Monolíticos para Microsserviços*), strangler fig na prática; *Microservices Patterns* (Chris Richardson).
 
 ## Tentativas
 

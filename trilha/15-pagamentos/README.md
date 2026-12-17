@@ -28,6 +28,7 @@ CAP theorem, Compensating transaction, Choreography, Event sourcing, CQRS, OWASP
 - **Essencial:** *Designing Data-Intensive Applications* (Kleppmann e Riccomini, 2ª ed., 2026; a 1ª ed. de 2017 também serve), capítulos de transações e de consistência; *Microservices Patterns* (Richardson), capítulo de sagas.
 - **Grátis:** "Accounting for Developers" (Modern Treasury) sobre ledger de dupla entrada; "Designing robust and predictable APIs with idempotency" (blog da Stripe).
 - **Grátis:** OWASP Top 10 e o guia de segurança de APIs da OWASP.
+- **Grátis, sobre sagas:** "Pattern: Saga" (microservices.io) e "Padrões saga" da AWS, em português. Links em [livros.md](../../referencias/livros.md#grátis-e-em-português-os-temas-do-vídeo).
 
 ## Tentativas
 

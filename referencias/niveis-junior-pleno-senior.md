@@ -45,6 +45,8 @@ O recado do vídeo: as empresas voltaram a cobrar **fundamentos**. Não basta sa
 
 Livro que o vídeo recomenda: *Migrando Sistemas Monolíticos para Microsserviços* (Sam Newman; o original é *Monolith to Microservices*), leitura essencial da M6.
 
+Material grátis e em português para cada uma dessas perguntas: [livros.md, seção "Grátis e em português"](livros.md#grátis-e-em-português-os-temas-do-vídeo).
+
 O mentor usa essas perguntas nos aquecimentos, nas revisões e, obrigatoriamente, nas entrevistas C1, C2 e C3.
 
 ## O que se espera em cada nível

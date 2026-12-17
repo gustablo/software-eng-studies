@@ -22,6 +22,7 @@ Horizontal scaling, Elasticity, Autoscaling, Containers, Serverless, Twelve-fact
 
 - **Essencial:** *System Design Interview*, vol. 1 (Alex Xu), capítulo 9 (web crawler).
 - **Grátis:** The Twelve-Factor App (12factor.net/pt_br).
+- **Grátis, em português:** a documentação do Amazon EC2 Auto Scaling (escalonamento dinâmico, agendado e preditivo) e o post "Comércio eletrônico bem-sucedido na Black Friday com a AWS". Links em [livros.md](../../referencias/livros.md#grátis-e-em-português-os-temas-do-vídeo).
 - **Aprofundar:** *Docker Deep Dive* (Nigel Poulton).
 
 ## Tentativas

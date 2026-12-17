@@ -10,6 +10,47 @@ Os livros e materiais gratuitos que cobrem a jornada inteira, separados por tema
 - **Anote nas suas palavras** em `conceitos/`. Grifar não é aprender.
 - Edição: quando houver tradução, ela está marcada como "PT". Antes de comprar, confira se é a edição mais nova.
 
+## Grátis e em português: os temas do vídeo
+
+O vídeo de referência (Renato Augusto) cobra fundamentos que dá para estudar sem gastar nada. Pesquisado em 2026-12-17. Os links em inglês estão marcados com (en).
+
+**"O que acontece quando você digita google.com?" (O1)**
+- [Como a Web funciona (MDN)](https://developer.mozilla.org/pt-BR/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works): a visão geral, curta.
+- [O que acontece quando você digita uma URL e aperta Enter, com saídas reais do curl (TabNews)](https://www.tabnews.com.br/prodready/o-que-acontece-quando-voce-digita-uma-url-e-aperta-enter-com-saidas-reais-do-curl): DNS, TCP, TLS e tempo até o primeiro byte, medidos. É o formato do entregável da O1.
+- [O que acontece quando você clica em uma URL no seu navegador (freeCodeCamp)](https://www.freecodecamp.org/portuguese/news/o-que-acontece-quando-voce-clica-em-um-url-no-seu-navegador/).
+- [Análise detalhada de um navegador moderno, parte 2 (Chrome for Developers)](https://developer.chrome.com/blog/inside-browser-part2?hl=pt-br): o lado de dentro do navegador, da navegação à renderização (série de 4 posts).
+- Akitando, série "Introdução a Redes" ([lista no blog](https://akitaonrails.com/tags/redes/)): o #123 "Como sua Internet Funciona" (DHCP, ARP, DNS, NAT) e o [#124 "Como Funciona Sockets, Cliente, Servidor e a Web?"](https://akitaonrails.com/2022/08/04/akitando-124-como-funciona-sockets-cliente-servidor-e-a-web-introducao-a-redes-parte-4/) são os mais ligados à pergunta.
+- (en) [alex/what-happens-when](https://github.com/alex/what-happens-when): a resposta mais detalhada que existe, mantida pela comunidade no GitHub.
+- (en) [*High Performance Browser Networking*](https://hpbn.co/), grátis: capítulo 2 ("Building Blocks of TCP") e capítulo 4 ([TLS](https://hpbn.co/tls)).
+- (en) [Mess With DNS](https://jvns.ca/blog/2021/12/15/mess-with-dns/) (Julia Evans): um laboratório para mexer em registros DNS de verdade.
+
+**Concorrência, paralelismo, CPU bound e I/O bound (O7)**
+- Akitando [#43 "Concorrência e Paralelismo, parte 1"](https://akitaonrails.com/2019/03/13/akitando-43-concorrencia-e-paralelismo-parte-1-entendendo-back-end-para-iniciantes-parte-3/) e [#44, parte 2](https://akitaonrails.com/2019/03/20/akitando-44-concorrencia-e-paralelismo-parte-2-entendendo-back-end-para-iniciantes-parte-4/): processos, threads, escalonador e como cada linguagem lida com isso. O blog tem o roteiro escrito.
+- [Concorrência ou paralelismo: threads, processes, fibers e actors (Alura)](https://www.alura.com.br/artigos/concorrencia-ou-paralelismo-threads-processes-fibers-e-actors).
+- (en) [Concurrency is not Parallelism (Rob Pike)](https://go.dev/blog/waza-talk): a palestra que fixou a diferença. Concorrência é estrutura, paralelismo é execução; um programa pode ser concorrente com um único núcleo, mas não paralelo.
+- (en) [*Operating Systems: Three Easy Pieces*](https://pages.cs.wisc.edu/~remzi/OSTEP/), grátis: capítulos 4 a 7 (processo, troca de contexto, escalonamento) e 26 a 32 (concorrência).
+
+**Transações e ACID (D3)**
+- [Bancos de dados ACID explicados (freeCodeCamp)](https://www.freecodecamp.org/portuguese/news/bancos-de-dados-acid-atomicidade-consistencia-isolamento-e-durabilidade-explicados/).
+- (en) Documentação do Postgres: [Reliability and the Write-Ahead Log](https://www.postgresql.org/docs/current/wal.html) (a durabilidade de verdade) e Transaction Isolation.
+
+**Escalabilidade, elasticidade e a Black Friday (E09, C2)**
+- [O que é o Amazon EC2 Auto Scaling (AWS, em português)](https://docs.aws.amazon.com/pt_br/autoscaling/ec2/userguide/what-is-amazon-ec2-auto-scaling.html): escalonamento dinâmico, agendado e preditivo. O agendado e o preditivo são a resposta da pegadinha: a máquina precisa estar de pé antes do pico.
+- [PERF02-BP05: dimensionar recursos de computação dinamicamente (AWS Well-Architected)](https://docs.aws.amazon.com/pt_br/wellarchitected/latest/performance-efficiency-pillar/perf_compute_hardware_scale_compute_resources_dynamically.html): elasticidade para não pagar por capacidade parada.
+- [Comércio eletrônico bem-sucedido na Black Friday com a AWS, parte 1 (blog AWS Brasil)](https://aws.amazon.com/pt/blogs/aws-brasil/comercio-eletronico-bem-sucedido-na-black-friday-com-a-aws-parte-1).
+- [Escalabilidade em datas sazonais: como suportar 10x mais tráfego (Mercado Pago)](https://www.mercadopago.com.br/blog/escalabilidade-datas-sazonais-infraestrutura): teste de carga antes do pico.
+- (en) [Mercado Libre na Black Friday (estudo de caso da Datadog)](https://www.datadoghq.com/case-studies/mercado-libre/): simulação de demanda semanas antes e o que se monitora no dia. É material de fornecedor, leia como tal.
+
+**Transações distribuídas e sagas (E15, C3)**
+- [Padrões saga (AWS, em português)](https://docs.aws.amazon.com/pt_br/prescriptive-guidance/latest/cloud-design-patterns/saga.html) e [coreografia saga](https://docs.aws.amazon.com/pt_br/prescriptive-guidance/latest/cloud-design-patterns/saga-choreography.html): compensação, coreografia vs orquestração e o fato de que a saga não dá isolamento.
+- (en) [Pattern: Saga (microservices.io, Chris Richardson)](https://microservices.io/patterns/data/saga): a definição de quem popularizou o padrão.
+- (en) [Saga distributed transactions pattern (Microsoft)](https://learn.microsoft.com/azure/architecture/patterns/saga): inclui os riscos, como compensações que também falham.
+
+**Migrar o monolito (E12, M6, C3)**
+- [Decompor monólitos em microsserviços (AWS, guia em português)](https://docs.aws.amazon.com/pt_br/prescriptive-guidance/latest/modernization-decomposing-monoliths/welcome.html): padrões de decomposição e strangler fig.
+- [Decomposição de monólitos, segundo Sam Newman (InfoQ Brasil)](https://www.infoq.com/br/news/2020/06/monolith-decomposition-newman): um resumo das ideias do livro que o vídeo recomenda.
+- (en) [Strangler Fig Application (Martin Fowler)](https://martinfowler.com/bliki/StranglerFigApplication.html): o texto original. A razão principal para trocar aos poucos em vez de reescrever é reduzir o risco.
+
 ## O núcleo: 12 livros, nesta ordem
 
 | # | Livro | Por que este | Quando, na jornada |
@@ -19,7 +60,7 @@ Os livros e materiais gratuitos que cobrem a jornada inteira, separados por tema
 | 3 | *Unit Testing: Principles, Practices, and Patterns* (Vladimir Khorikov) | Saber o que testar e o que não testar | O5 |
 | 4 | *Use a Cabeça! Padrões de Projetos* (Freeman e Robson, 2ª ed.) · PT | Patterns com exemplos que grudam | O6 |
 | 5 | *System Design Interview*, vol. 1 (Alex Xu) | O roteiro de system design e 12 problemas clássicos | E01 a E10 |
-| 6 | *Designing Data-Intensive Applications* (Kleppmann e Riccomini, 2ª ed., 2026) | A bíblia de dados e sistemas distribuídos | D1 a D8 e E01 em diante, como consulta |
+| 6 | *Designing Data-Intensive Applications* (Kleppmann e Riccomini, 2ª ed., 2026) · PT: *Projetando Aplicações com Uso Intensivo de Dados* (Novatec, 2026) | A bíblia de dados e sistemas distribuídos | D1 a D8 e E01 em diante, como consulta |
 | 7 | *Get Your Hands Dirty on Clean Architecture* (Tom Hombergs, 2ª ed.) | Arquitetura hexagonal na prática, curto | O8 |
 | 8 | *Release It!* (Michael Nygard, 2ª ed.) | Como sistemas quebram em produção e como evitar | E05, E12, M2 |
 | 9 | *Fundamentals of Software Architecture* (Richards e Ford, 2ª ed., 2025) | Estilos de arquitetura e como decidir entre eles | O8, E12, E19 |
@@ -37,6 +78,7 @@ Os livros e materiais gratuitos que cobrem a jornada inteira, separados por tema
 | MDN Web Docs: HTTP, grátis e em PT | jr | Referência de HTTP | O1 |
 | *Redes de Computadores e a Internet* (Kurose e Ross) · PT | jr → pleno | Redes em profundidade | O1 |
 | *Operating Systems: Three Easy Pieces* (Arpaci-Dusseau), grátis em ostep.org | jr → pleno | Processos, memória, concorrência | O7 |
+| Zines de Julia Evans: *Networking! ACK!* e *How DNS Works* (wizardzines.com) | jr | Redes em quadrinhos: DNS, TCP, TLS e HTTP em poucas páginas | O1 |
 
 ### Estruturas de dados, algoritmos e entrevista técnica
 
@@ -110,7 +152,7 @@ Os livros e materiais gratuitos que cobrem a jornada inteira, separados por tema
 
 | Livro | Nível | Para quê | Onde |
 |-------|-------|----------|------|
-| *Designing Data-Intensive Applications* (Kleppmann e Riccomini, 2ª ed., 2026) | pleno → sênior | Tudo sobre dados em escala | D3, D5 a D8, E01 a E19 |
+| *Designing Data-Intensive Applications* (Kleppmann e Riccomini, 2ª ed., 2026) · PT: *Projetando Aplicações com Uso Intensivo de Dados* (Novatec) | pleno → sênior | Tudo sobre dados em escala | D3, D5 a D8, E01 a E19 |
 | *SQL Performance Explained* (Winand), grátis em use-the-index-luke.com | jr → pleno | Índices de verdade | D2, E11 |
 | *SQL Antipatterns, Vol. 1* (Bill Karwin) | jr → pleno | Erros clássicos de modelagem | D1, D4 |
 | *Database Internals* (Alex Petrov) | sênior | Como bancos funcionam por dentro | D6, E10, E18 |
@@ -133,9 +175,9 @@ Os livros e materiais gratuitos que cobrem a jornada inteira, separados por tema
 
 | Livro | Nível | Para quê | Onde |
 |-------|-------|----------|------|
-| *Building Microservices* (Sam Newman, 2ª ed.) | pleno → sênior | Quando e como | E12 |
-| *Monolith to Microservices* (Sam Newman; em português, *Migrando Sistemas Monolíticos para Microsserviços*) | sênior | Migração gradual, strangler fig | E12, M6 |
-| *Microservices Patterns* (Chris Richardson) | sênior | Sagas, CQRS, event sourcing | E15 |
+| *Building Microservices* (Sam Newman, 2ª ed.) · PT: *Criando Microsserviços* | pleno → sênior | Quando e como | E12 |
+| *Monolith to Microservices* (Sam Newman) · PT: *Migrando Sistemas Monolíticos para Microsserviços* (Novatec, ISBN 978-65-86057-04-1). O livro que o vídeo de referência recomenda | sênior | Migração gradual, strangler fig | E12, M6 |
+| *Microservices Patterns* (Chris Richardson, 2018). A 2ª ed. está em pré-lançamento na Manning, prevista para 2027 | sênior | Sagas, CQRS, event sourcing | E15 |
 | *Release It!* (Michael Nygard, 2ª ed.) | pleno → sênior | Estabilidade em produção | E05, E12, M2 |
 | *Kafka: The Definitive Guide* (2ª ed.) | pleno | Kafka por dentro | E05 |
 
