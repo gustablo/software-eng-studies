@@ -1,11 +1,12 @@
 # software-eng-studies
 
-Meus estudos de **código**, **system design** e **produto**, de júnior a sênior, com o Claude como mentor socrático.
+Meus estudos de **código**, **dados**, **system design** e **produto**, de júnior a sênior, com o Claude como mentor socrático.
 
 Em vez de decorar teoria, eu sigo uma [jornada](jornada.md) única, em três blocos (base de júnior, autonomia de pleno, julgamento de sênior), com quatro tipos de desafio na mesma fila:
 
 - **19 desafios de system design** (do encurtador de links ao Pix, ao Google Docs e a um assistente com IA);
-- **13 oficinas de código** (live coding, SQL, código limpo, testes, design patterns, concorrência, arquitetura hexagonal, segurança, Docker e CI/CD, DDD, programar com IA);
+- **9 treinos de dados** (modelar tabelas, escrever as queries, escolher índices e o banco certo, e um simulado de entrevista de modelagem);
+- **13 oficinas de código** (live coding, depuração, código limpo, testes, design patterns, concorrência, arquitetura hexagonal, segurança, Docker e CI/CD, DDD, programar com IA);
 - **8 missões sêniores** (incidente às 3h, migração sem downtime, RFC defendida em reunião, DDD, custo de cloud, discovery de produto...);
 - **3 entrevistas simuladas**, uma no fim de cada bloco, para saber se eu passaria numa entrevista daquele nível.
 
@@ -69,6 +70,7 @@ Também dá para só conversar: perguntar um conceito, pedir uma dica, colar um 
 ```
 progresso/        estado atual e histórico de sessões
 trilha/           os 19 degraus de system design; cada um com as suas tentativas versionadas
+dados/            os 9 treinos de dados
 oficina/          as 13 oficinas de código
 senior/           as 8 missões sêniores
 entrevistas/      as 3 entrevistas simuladas
@@ -82,4 +84,4 @@ templates/        modelos usados pelo mentor
 
 ## A jornada
 
-Veja [jornada.md](jornada.md). Índices por tipo: [trilha](trilha/README.md), [oficinas](oficina/README.md), [missões](senior/README.md) e [entrevistas](entrevistas/README.md).
+Veja [jornada.md](jornada.md). Índices por tipo: [trilha](trilha/README.md), [dados](dados/README.md), [oficinas](oficina/README.md), [missões](senior/README.md) e [entrevistas](entrevistas/README.md).

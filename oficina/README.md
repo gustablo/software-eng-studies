@@ -7,10 +7,10 @@ Você usa a linguagem que já usa no trabalho (o mentor pergunta na primeira ofi
 | Oficina | Vem depois de | Status |
 |---------|---------------|--------|
 | [O1: A web na prática: sua primeira API](O1-web-na-pratica/README.md) | início da jornada (antes da etapa 01) | não iniciada |
-| [O2: SQL na mão: modelagem, consultas e índices](O2-sql-na-mao/README.md) | etapa 01 | não iniciada |
+| [O2: Debugar e ler código que não é seu](O2-debugar-e-ler-codigo/README.md) | treino D1 | não iniciada |
 | [O3: Live coding 1: estruturas de dados e Big O](O3-estruturas-de-dados-e-big-o/README.md) | etapa 02 | não iniciada |
 | [O4: Código limpo e refatoração](O4-codigo-limpo-e-refatoracao/README.md) | oficina O3 | não iniciada |
-| [O5: Testes automatizados e TDD](O5-testes-automatizados/README.md) | etapa 03 | não iniciada |
+| [O5: Testes automatizados e TDD](O5-testes-automatizados/README.md) | treino D2 | não iniciada |
 | [O6: SOLID e design patterns](O6-solid-e-design-patterns/README.md) | oficina O5 | não iniciada |
 | [O7: Concorrência na prática](O7-concorrencia/README.md) | oficina O6 | não iniciada |
 | [O8: Arquitetura do código: camadas e hexagonal](O8-arquitetura-do-codigo/README.md) | etapa 05 | não iniciada |

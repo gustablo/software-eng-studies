@@ -15,7 +15,8 @@ CRITERIOS = [("Produto", 2.0), ("Requisitos", 1.0), ("Arquitetura", 2.0), ("Dado
              ("Escala", 1.5), ("Trade-offs", 1.0), ("Reviravolta", 1.0)]
 CRITERIOS_OFICINA = [("Entendimento", 1.5), ("Correção", 2.0), ("Design", 2.0), ("Testes", 1.5),
                      ("Complexidade", 1.0), ("Explicação", 1.0), ("Reviravolta", 1.0)]
-TIPOS = {"E": ("", ""), "M": ("missao", "sênior"), "O": ("oficina", "código"), "C": ("entrevista", "entrevista")}
+TIPOS = {"E": ("", ""), "M": ("missao", "sênior"), "D": ("dados", "dados"), "O": ("oficina", "código"),
+         "C": ("entrevista", "entrevista")}
 
 
 def ler(caminho):
@@ -50,12 +51,14 @@ def linhas_tabela(texto):
 # ---------- dados ----------
 etapas = []  # itens da jornada, na ordem
 for linha in ler("jornada.md").splitlines():
-    m = re.match(r"^\|\s*([EMOC]\d+)\s*\|\s*\[(.+?)\]\((.+?)\)", linha)
+    m = re.match(r"^\|\s*([EMDOC]\d+)\s*\|\s*\[(.+?)\]\((.+?)\)", linha)
     if not m:
         continue
     status = re.search(r"\*\*Status:\*\*\s*(.+)", ler(m.group(3)))
-    etapas.append({"n": m.group(1), "titulo": m.group(2), "tipo": m.group(1)[0],
-                   "status": (status.group(1).strip().lower() if status else "não iniciada")})
+    st = status.group(1).strip().lower() if status else "não iniciada"
+    st = {"concluído": "concluída", "não iniciado": "não iniciada"}.get(st, st)  # treinos usam o masculino
+    etapas.append({"n": m.group(1), "titulo": m.group(2).replace("Treino de dados: ", ""),
+                   "tipo": m.group(1)[0], "status": st})
 
 notas = []
 for c in linhas_tabela(ler("progresso/notas.md")):
@@ -73,6 +76,12 @@ for c in linhas_tabela(ler("progresso/notas-oficina.md")):
         continue
     notas.append({"data": c[0], "etapa": c[1], "tentativa": c[2], "crit": [num(x) for x in c[3:10]],
                   "nota": num(c[10]), "resultado": c[11], "auto": num(c[12]) if len(c) > 12 else None, "tipo": "O"})
+
+for c in linhas_tabela(ler("progresso/notas-dados.md")):
+    if len(c) < 12 or num(c[10]) is None:
+        continue
+    notas.append({"data": c[0], "etapa": c[1], "tentativa": c[2], "crit": [None] * 7, "nota": num(c[10]),
+                  "resultado": c[11], "auto": num(c[12]) if len(c) > 12 else None, "tipo": "D"})
 
 for arquivo, tipo in (("progresso/notas-senior.md", "M"), ("progresso/notas-entrevistas.md", "C")):
     for c in linhas_tabela(ler(arquivo)):
@@ -213,9 +222,9 @@ h1 {{ font-size:26px; margin:0 0 4px; }} h2 {{ font-size:15px; margin:0 0 14px; 
 .num {{ font-variant-numeric:tabular-nums; width:30px; color:var(--mut); }} .nome {{ flex:1; }}
 svg {{ width:100%; height:auto; }} .grade {{ fill:none; stroke:var(--ln); }} .meta {{ stroke:var(--ok); stroke-dasharray:4 4; }}
 .area {{ fill:color-mix(in srgb,var(--ac) 22%,transparent); stroke:var(--ac); stroke-width:2; }}
-.ponto {{ fill:var(--ac); }} .ponto.ok {{ fill:var(--ok); }} .ponto.ruim {{ fill:var(--bad); }} .ponto.missao {{ fill:#9333ea; }} .ponto.oficina {{ fill:#0891b2; }} .ponto.entrevista {{ fill:#d97706; }}
+.ponto {{ fill:var(--ac); }} .ponto.ok {{ fill:var(--ok); }} .ponto.ruim {{ fill:var(--bad); }} .ponto.missao {{ fill:#9333ea; }} .ponto.dados {{ fill:#0891b2; }} .ponto.oficina {{ fill:#db2777; }} .ponto.entrevista {{ fill:#d97706; }}
 .tag {{ font-style:normal; font-size:11px; padding:1px 7px; border-radius:99px; background:color-mix(in srgb,#9333ea 18%,transparent); color:#9333ea; margin-left:6px; }}
-.tag.oficina {{ background:color-mix(in srgb,#0891b2 18%,transparent); color:#0891b2; }} .tag.entrevista {{ background:color-mix(in srgb,#d97706 18%,transparent); color:#d97706; }}
+.tag.dados {{ background:color-mix(in srgb,#0891b2 18%,transparent); color:#0891b2; }} .tag.oficina {{ background:color-mix(in srgb,#db2777 18%,transparent); color:#db2777; }} .tag.entrevista {{ background:color-mix(in srgb,#d97706 18%,transparent); color:#d97706; }}
 h2 small {{ text-transform:none; font-weight:400; letter-spacing:0; }}
 .traco {{ fill:none; stroke:var(--ac); stroke-width:2.5; }}
 .rotulo {{ fill:var(--mut); font-size:11px; }} .valor {{ fill:var(--tx); font-size:12px; font-weight:600; }}
@@ -250,7 +259,7 @@ h2 small {{ text-transform:none; font-weight:400; letter-spacing:0; }}
     <div class="card"><h2>Onde ganho e perco pontos <small>(oficinas de código)</small></h2>{barras_criterios(notas, "O", CRITERIOS_OFICINA)}</div>
   </div>
 </section>
-<div class="card" style="margin-bottom:16px"><h2>Evolução das notas <small>(verde: etapa · azul: oficina · roxo: missão · laranja: entrevista · vermelho: abaixo de 7)</small></h2>{linha_notas(notas)}</div>
+<div class="card" style="margin-bottom:16px"><h2>Evolução das notas <small>(verde: etapa · roxo: missão · azul: treino de dados · rosa: oficina · laranja: entrevista · vermelho: abaixo de 7)</small></h2>{linha_notas(notas)}</div>
 <div class="card" style="margin-bottom:16px"><h2>Rodadas de reunião</h2>{linha_notas([{"etapa": r["data"][5:], "tentativa": "", "nota": r["nota"]} for r in reunioes]) if reunioes else "<p class='vazio'>Cada sessão tem uma rodada de reunião. A evolução aparece aqui.</p>"}</div>
 <div class="card"><h2>Conceitos</h2>{lista_conceitos}</div>
 </main></body></html>

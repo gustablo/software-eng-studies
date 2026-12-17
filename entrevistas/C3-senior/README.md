@@ -1,7 +1,7 @@
 # Entrevista C3: sênior
 
 **Status:** não iniciada
-**Vem depois de:** etapa 18 (logo antes do chefe final)
+**Vem depois de:** treino D9 (logo antes do chefe final)
 
 ## O formato
 

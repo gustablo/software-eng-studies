@@ -23,7 +23,7 @@ Tudo o que as entrevistas cobram é uma forma de testar isso.
 | **Escopo** | Tarefa definida por outra pessoa | Feature de ponta a ponta | Sistema ou projeto; ajuda a definir o que fazer |
 | **Autonomia** | Precisa de direção e revisão frequente | Precisa de direção nas decisões grandes | Dá direção aos outros; sabe quando pedir ajuda e a quem |
 | **Código** | Código que funciona, legível, com testes básicos | Código bem estruturado, testável, que outros conseguem manter | Define padrões; enxerga o custo de manutenção de longo prazo |
-| **Fundamentos** | HTTP, REST, SQL, OOP, Git, estruturas de dados básicas | Cache, filas, índices, transações, concorrência, segurança | Sistemas distribuídos, consistência, falhas, desempenho em escala |
+| **Fundamentos** | HTTP, REST, SQL, OOP, Git, depuração, estruturas de dados básicas | Cache, filas, índices, transações, concorrência, segurança | Sistemas distribuídos, consistência, falhas, desempenho em escala |
 | **Design** | Design de uma classe ou endpoint | Design de um serviço e da sua API | System design com trade-offs, evolução e custo |
 | **Operação** | Lê logs e reproduz um bug | Coloca em produção, monitora, participa de incidentes | Lidera incidentes, define SLOs, previne a classe inteira de problemas |
 | **Comunicação** | Faz boas perguntas, avisa quando trava | Explica decisões técnicas, faz code review útil | Escreve RFCs, convence, discorda bem, traduz técnica para negócio |
@@ -47,7 +47,8 @@ Tudo o que as entrevistas cobram é uma forma de testar isso.
 | Triagem com RH | Motivação, comunicação, faixa salarial | ✓ | ✓ | ✓ | [banco de histórias](../historias-star.md) |
 | Teste técnico para casa (take-home) | Código, testes, organização, README | ✓ | ✓ | às vezes | O4, O5, O6, O8 |
 | Live coding (algoritmos) | Estruturas de dados, Big O, raciocínio em voz alta | ✓ | ✓ | ✓ | O3, O9 |
-| Perguntas técnicas | Fundamentos e a sua stack | ✓ | ✓ (mais fundo) | ✓ (casos-limite) | O1, O2, O7, O10, revisões espaçadas |
+| Modelagem de dados | Tabelas, queries, índices, escolha de banco | ✓ | ✓ | ✓ | D1 a D9 (D9 é um simulado) |
+| Perguntas técnicas | Fundamentos e a sua stack | ✓ | ✓ (mais fundo) | ✓ (casos-limite) | O1, D1 a D3, O7, O10, revisões espaçadas |
 | Code review | Ler código alheio, priorizar, comunicar | às vezes | ✓ | ✓ | O13, M1 |
 | Coding com IA liberada | Especificar, verificar, explicar | às vezes | ✓ | ✓ | O13, C3 |
 | System design | Arquitetura, trade-offs, escala, falhas | raro | ✓ (menor) | ✓ (principal) | E01 a E19 |
@@ -85,7 +86,9 @@ Tudo o que as entrevistas cobram é uma forma de testar isso.
 | Tema | Júnior | Pleno | Sênior | Itens da jornada |
 |------|:------:|:-----:|:------:|------------------|
 | HTTP, REST, como a web funciona | ●●● | ●●● | ●●● | O1, E01 |
-| SQL, modelagem, índices, transações | ●●● | ●●● | ●●● | O2, E01, E11, M5 |
+| SQL, modelagem, índices, transações | ●●● | ●●● | ●●● | D1 a D4, E01, E11, M5 |
+| Escolha de banco, NoSQL, particionamento | ●○○ | ●●○ | ●●● | D5 a D9 |
+| Depurar e ler código alheio | ●●● | ●●● | ●●○ | O2, M2 |
 | Estruturas de dados e algoritmos | ●●● | ●●○ | ●○○ | O3, O9 |
 | OOP, código limpo, refatoração | ●●● | ●●● | ●●○ | O4 |
 | Testes | ●●○ | ●●● | ●●● | O5, O13 |

@@ -1,7 +1,7 @@
 # Oficina O5: Testes automatizados e TDD
 
 **Status:** não iniciada
-**Vem depois de:** etapa 03
+**Vem depois de:** treino D2
 **Formato:** código de verdade, na linguagem que você usa no trabalho
 
 ## O desafio

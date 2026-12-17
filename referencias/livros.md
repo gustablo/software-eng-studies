@@ -19,7 +19,7 @@ Os livros e materiais gratuitos que cobrem a jornada inteira, separados por tema
 | 3 | *Unit Testing: Principles, Practices, and Patterns* (Vladimir Khorikov) | Saber o que testar e o que não testar | O5 |
 | 4 | *Use a Cabeça! Padrões de Projetos* (Freeman e Robson, 2ª ed.) · PT | Patterns com exemplos que grudam | O6 |
 | 5 | *System Design Interview*, vol. 1 (Alex Xu) | O roteiro de system design e 12 problemas clássicos | E01 a E10 |
-| 6 | *Designing Data-Intensive Applications* (Kleppmann e Riccomini, 2ª ed., 2026) | A bíblia de dados e sistemas distribuídos | E01 em diante, como consulta |
+| 6 | *Designing Data-Intensive Applications* (Kleppmann e Riccomini, 2ª ed., 2026) | A bíblia de dados e sistemas distribuídos | D1 a D8 e E01 em diante, como consulta |
 | 7 | *Get Your Hands Dirty on Clean Architecture* (Tom Hombergs, 2ª ed.) | Arquitetura hexagonal na prática, curto | O8 |
 | 8 | *Release It!* (Michael Nygard, 2ª ed.) | Como sistemas quebram em produção e como evitar | E05, E12, M2 |
 | 9 | *Fundamentals of Software Architecture* (Richards e Ford, 2ª ed., 2025) | Estilos de arquitetura e como decidir entre eles | O8, E12, E19 |
@@ -59,7 +59,9 @@ Os livros e materiais gratuitos que cobrem a jornada inteira, separados por tema
 | *Clean Code* (Robert C. Martin; 1ª ed. em PT como *Código Limpo*; 2ª ed. reescrita em 2025) | jr → pleno | Nomes, funções, legibilidade. Leia com senso crítico | O4 |
 | *Tidy First?* (Kent Beck, 2023) | pleno | Arrumar em passos pequenos e quando vale | O4 |
 | *Working Effectively with Legacy Code* (Michael Feathers) | pleno → sênior | Mexer em código sem testes | O4, M6 |
-| *O Programador Pragmático* (Hunt e Thomas, ed. de 20 anos) · PT | jr → sênior | Hábitos de ofício | qualquer momento |
+| *O Programador Pragmático* (Hunt e Thomas, ed. de 20 anos) · PT | jr → sênior | Hábitos de ofício, depuração | O2 |
+| *Debugging: The 9 Indispensable Rules* (David Agans) | jr | Método para achar qualquer bug | O2 |
+| *The Programmer's Brain* (Felienne Hermans) | jr → pleno | Ler e entender código alheio | O2 |
 | *Code Complete* (Steve McConnell, 2ª ed.) | referência | Construção de software em detalhe | consulta |
 
 ### Testes
@@ -108,11 +110,14 @@ Os livros e materiais gratuitos que cobrem a jornada inteira, separados por tema
 
 | Livro | Nível | Para quê | Onde |
 |-------|-------|----------|------|
-| *Designing Data-Intensive Applications* (Kleppmann e Riccomini, 2ª ed., 2026) | pleno → sênior | Tudo sobre dados em escala | E01 a E19 |
-| *SQL Performance Explained* (Winand), grátis em use-the-index-luke.com | jr → pleno | Índices de verdade | O2, E11 |
-| *SQL Antipatterns, Vol. 1* (Bill Karwin) | jr → pleno | Erros clássicos de modelagem | O2 |
-| *Database Internals* (Alex Petrov) | sênior | Como bancos funcionam por dentro | E10, E18 |
+| *Designing Data-Intensive Applications* (Kleppmann e Riccomini, 2ª ed., 2026) | pleno → sênior | Tudo sobre dados em escala | D3, D5 a D8, E01 a E19 |
+| *SQL Performance Explained* (Winand), grátis em use-the-index-luke.com | jr → pleno | Índices de verdade | D2, E11 |
+| *SQL Antipatterns, Vol. 1* (Bill Karwin) | jr → pleno | Erros clássicos de modelagem | D1, D4 |
+| *Database Internals* (Alex Petrov) | sênior | Como bancos funcionam por dentro | D6, E10, E18 |
+| *Fundamentals of Data Engineering* (Reis e Housley) | pleno → sênior | Dados analíticos, pipelines, warehouse | D8 |
 | *Refactoring Databases* (Ambler e Sadalage) | sênior | Migrações seguras | M5 |
+| *The DynamoDB Book* (Alex DeBrie) | pleno → sênior | Modelar NoSQL pelo padrão de acesso | D5 |
+| *The Data Warehouse Toolkit* (Kimball e Ross, 3ª ed.) | sênior | Modelagem dimensional | D8 |
 
 ### System design e sistemas distribuídos
 

@@ -1,7 +1,7 @@
 # Entrevista C1: júnior
 
 **Status:** não iniciada
-**Vem depois de:** missão M1 (fecha o bloco de base: O1 a O7, E01 a E04)
+**Vem depois de:** treino D3 (fecha o bloco de base: E01 a E04, D1 a D3, O1 a O7 e M1)
 
 ## O formato
 
@@ -10,7 +10,7 @@
 | Bloco | Tempo | O que acontece |
 |-------|-------|----------------|
 | Apresentação | 5 min | "Me fala de você" e um projeto que você fez, em 2 minutos. |
-| Fundamentos | 15 min | 6 a 8 perguntas rápidas: HTTP e REST, SQL (JOIN, índice, transação), OOP, testes, o que acontece quando você digita uma URL. |
+| Fundamentos | 15 min | 6 a 8 perguntas rápidas: HTTP e REST, SQL (JOIN, índice, transação), OOP, testes, como você depura um bug, o que acontece quando você digita uma URL. |
 | Live coding | 25 min | 1 problema fácil a médio, no nível da O3, falando em voz alta. |
 | Comportamental | 10 min | 2 perguntas: um erro que você cometeu e uma vez em que aprendeu algo rápido. Resposta no formato STAR. |
 | Suas perguntas | 5 min | Você entrevista a empresa. |

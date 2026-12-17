@@ -1,7 +1,7 @@
 # Entrevista C2: pleno
 
 **Status:** não iniciada
-**Vem depois de:** missão M5 (fecha o bloco do meio)
+**Vem depois de:** missão M5 (fecha o bloco do pleno)
 
 ## O formato
 

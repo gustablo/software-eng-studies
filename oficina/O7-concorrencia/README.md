@@ -6,15 +6,15 @@
 
 ## O desafio
 
-Um contador de curtidas perde votos quando muita gente curte ao mesmo tempo, e um sistema de estoque vende o mesmo produto duas vezes. Você reproduz os dois bugs com um teste de carga simples, explica por que acontecem e corrige de três jeitos diferentes, comparando os trade-offs.
+Um contador de curtidas em memória perde votos quando muita gente curte ao mesmo tempo, e um worker que processa pedidos em paralelo às vezes trava para sempre. Você reproduz os dois bugs com um teste de carga simples, explica por que acontecem e corrige de três jeitos diferentes, comparando os trade-offs. O lado do banco (locks e isolamento) fica para o treino D3, logo depois.
 
 ## Conceitos novos
 
-Processo vs thread, condição de corrida, seção crítica, mutex e lock, operações atômicas, deadlock e como evitar, threads vs async/await e event loop (quando cada um serve, I/O vs CPU), pools de threads e de conexões, lock no banco (pessimista com `SELECT ... FOR UPDATE` vs otimista com coluna de versão), operações atômicas no Redis (`INCR`), por que "ler, somar e gravar" quebra.
+Processo vs thread, condição de corrida, seção crítica, mutex e lock, operações atômicas, deadlock e como evitar, threads vs async/await e event loop (quando cada um serve, I/O vs CPU), pools de threads e de conexões, operações atômicas no Redis (`INCR`), por que "ler, somar e gravar" quebra, e por que um lock em memória não protege nada quando existem vários servidores.
 
 ## Reusa
 
-Transações e isolamento (O2).
+O teste de carga e os testes da O5.
 
 ## Entregável
 
